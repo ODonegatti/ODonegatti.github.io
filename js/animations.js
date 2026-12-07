@@ -86,7 +86,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Contadores Numericos de Telemetria (Secao 02)
+     4. Contadores Numericos de Telemetria (Secoes 02 e 04 — PT-BR & Decimais)
      ------------------------------------------------------------------------ */
   function initTelemetryCounters() {
     const counters = document.querySelectorAll('[data-counter-target]');
@@ -94,19 +94,37 @@
       return;
     }
 
+    const formatCounterValue = (value, decimals, pad, useLocale) => {
+      if (decimals > 0) {
+        const fixed = value.toFixed(decimals);
+        return fixed.replace('.', ',');
+      }
+
+      const rounded = Math.round(value);
+      if (useLocale) {
+        return rounded.toLocaleString('pt-BR');
+      }
+      return pad > 0 ? String(rounded).padStart(pad, '0') : String(rounded);
+    };
+
     const animateCounter = (el) => {
       const target = Number(el.dataset.counterTarget);
+      if (!Number.isFinite(target)) return;
+
       const prefix = el.dataset.counterPrefix || '';
       const suffix = el.dataset.counterSuffix || '';
       const pad = Number(el.dataset.counterPad || 0);
+      const decimals = Number(el.dataset.counterDecimals || 0);
+      const useLocale = el.dataset.counterFormat === 'pt-BR';
       const duration = 1100;
-      const startTime = performance.now();
+      let startTime = 0;
 
       const tick = (now) => {
-        const progress = Math.min((now - startTime) / duration, 1);
+        if (!startTime) startTime = now;
+        const progress = Math.max(0, Math.min((now - startTime) / duration, 1));
         const eased = 1 - Math.pow(1 - progress, 3);
-        const current = Math.round(target * eased);
-        const formatted = pad > 0 ? String(current).padStart(pad, '0') : String(current);
+        const current = progress < 1 ? target * eased : target;
+        const formatted = formatCounterValue(current, decimals, pad, useLocale);
         el.textContent = `${prefix}${formatted}${suffix}`;
 
         if (progress < 1) {
@@ -126,22 +144,29 @@
           }
         });
       },
-      { threshold: 0.45 }
+      { threshold: 0.35 }
     );
 
     counters.forEach((el) => observer.observe(el));
   }
 
   /* ------------------------------------------------------------------------
-     5. Estado Ativo da Navbar Unica + Calibracao Lateral de Scroll
+     5. Estado Ativo da Navbar Unica, Progresso no Header & Scroll Calibration
      ------------------------------------------------------------------------ */
   function initNavigationTelemetry() {
+    const navbar = document.querySelector('.gd-navbar');
+    const navProgress = document.getElementById('gdNavProgress');
+    const indicator = document.getElementById('gdScrollIndicator');
     const navLinks = Array.from(document.querySelectorAll('.gd-navbar .nav-link[data-section]'));
     const sections = navLinks
       .map((link) => document.getElementById(link.dataset.section))
       .filter(Boolean);
 
+    let activeId = null;
+
     const setActive = (id) => {
+      if (id === activeId) return;
+      activeId = id;
       navLinks.forEach((link) => {
         const isCurrent = link.dataset.section === id;
         link.classList.toggle('active', isCurrent);
@@ -153,60 +178,142 @@
       });
     };
 
-    if ('IntersectionObserver' in window && sections.length) {
-      const sectionObserver = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              setActive(entry.target.id);
-            }
-          });
-        },
-        { rootMargin: '-38% 0px -48% 0px', threshold: 0 }
-      );
+    const trackTravelPx = 110;
+    let scrollTickPending = false;
 
-      sections.forEach((sec) => sectionObserver.observe(sec));
+    const updateScrollState = () => {
+      scrollTickPending = false;
 
-      // Limpa o estado ativo ao retornar ao topo (#hero)
-      const hero = document.getElementById('hero');
-      if (hero) {
-        const heroObserver = new IntersectionObserver(
-          (entries) => {
-            if (entries[0].isIntersecting) setActive('');
-          },
-          { rootMargin: '-30% 0px -55% 0px', threshold: 0 }
-        );
-        heroObserver.observe(hero);
+      const scrollY = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight;
+      const winHeight = window.innerHeight;
+      const scrollable = docHeight - winHeight;
+      const ratio = scrollable > 0 ? Math.min(Math.max(scrollY / scrollable, 0), 1) : 0;
+
+      if (navbar) {
+        navbar.classList.toggle('is-scrolled', scrollY > 24);
       }
+
+      if (navProgress) {
+        navProgress.style.transform = `scaleX(${ratio.toFixed(4)})`;
+      }
+
+      if (indicator) {
+        indicator.style.transform = `translateY(${(ratio * trackTravelPx).toFixed(1)}px)`;
+      }
+
+      if (!sections.length) return;
+
+      if (scrollY < 100) {
+        setActive('');
+        return;
+      }
+
+      if (scrollable > 0 && scrollY + winHeight >= docHeight - 28) {
+        setActive(sections[sections.length - 1].id);
+        return;
+      }
+
+      const focusLine = (navbar ? navbar.offsetHeight : 72) + winHeight * 0.32;
+      let currentId = '';
+
+      for (let i = 0; i < sections.length; i += 1) {
+        const rect = sections[i].getBoundingClientRect();
+        if (rect.top <= focusLine) {
+          currentId = sections[i].id;
+        }
+      }
+
+      setActive(currentId);
+    };
+
+    const scheduleUpdate = () => {
+      if (scrollTickPending) return;
+      scrollTickPending = true;
+      window.requestAnimationFrame(updateScrollState);
+    };
+
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleUpdate, { passive: true });
+    updateScrollState();
+
+    // Atualiza estado ativo ao clicar e fecha o menu colapsado no mobile
+    const collapseEl = document.getElementById('gdNavbarCollapse');
+    navLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        setActive(link.dataset.section || '');
+        if (
+          collapseEl &&
+          collapseEl.classList.contains('show') &&
+          window.bootstrap &&
+          window.bootstrap.Collapse
+        ) {
+          const instance = window.bootstrap.Collapse.getOrCreateInstance(collapseEl);
+          instance.hide();
+        }
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     6. Barras de Escala Horizontal k6 (Secao 04 — Resonantia)
+     ------------------------------------------------------------------------ */
+  function initBenchmarkBars() {
+    const charts = document.querySelectorAll('.gd-scale-chart');
+    if (!charts.length) return;
+
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+      charts.forEach((chart) => chart.classList.add('is-animated'));
+      return;
     }
 
-    // Fecha o menu colapsado no mobile ao clicar em qualquer link
-    const collapseEl = document.getElementById('gdNavbarCollapse');
-    if (collapseEl && window.bootstrap && window.bootstrap.Collapse) {
-      navLinks.forEach((link) => {
-        link.addEventListener('click', () => {
-          if (collapseEl.classList.contains('show')) {
-            const instance = window.bootstrap.Collapse.getOrCreateInstance(collapseEl);
-            instance.hide();
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-animated');
+            obs.unobserve(entry.target);
           }
         });
+      },
+      { threshold: 0.25 }
+    );
+
+    charts.forEach((chart) => {
+      const rect = chart.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.92) {
+        chart.classList.add('is-animated');
+      } else {
+        observer.observe(chart);
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     7. Fallback CAD Limpo para Imagens de Preview Remotas
+     ------------------------------------------------------------------------ */
+  function initPreviewFallbacks() {
+    const images = document.querySelectorAll('[data-preview-img]');
+    images.forEach((img) => {
+      const viewport = img.closest('.gd-preview-viewport');
+      if (!viewport) return;
+
+      const setFallback = () => viewport.classList.add('is-fallback');
+      const clearFallback = () => viewport.classList.remove('is-fallback');
+
+      img.addEventListener('error', setFallback);
+      img.addEventListener('load', () => {
+        if (img.naturalWidth > 0) {
+          clearFallback();
+        } else {
+          setFallback();
+        }
       });
-    }
 
-    // Indicador da regua lateral SCROLL_CALIBRATION
-    const indicator = document.getElementById('gdScrollIndicator');
-    if (indicator) {
-      const trackTravelPx = 110;
-      const updateIndicator = () => {
-        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-        const ratio = scrollable > 0 ? Math.min(Math.max(window.scrollY / scrollable, 0), 1) : 0;
-        indicator.style.transform = `translateY(${(ratio * trackTravelPx).toFixed(1)}px)`;
-      };
-
-      window.addEventListener('scroll', updateIndicator, { passive: true });
-      window.addEventListener('resize', updateIndicator, { passive: true });
-      updateIndicator();
-    }
+      if (img.complete && img.naturalWidth === 0) {
+        setFallback();
+      }
+    });
   }
 
   document.addEventListener('DOMContentLoaded', () => {
@@ -215,5 +322,7 @@
     initTypingEffect();
     initTelemetryCounters();
     initNavigationTelemetry();
+    initBenchmarkBars();
+    initPreviewFallbacks();
   });
 })();

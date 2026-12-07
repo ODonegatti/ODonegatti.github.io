@@ -17,18 +17,21 @@ Além de portfólio interativo, a página atua como currículo completo com **vi
 ## Arquitetura das Seções
 
 1. **01 // Hero & `PORTRAIT_SLOT_01`**
-   - Status operacional (`SYS_MODEL: GD-2026`), efeito de digitação (*typing*) no subtítulo técnico, barra de telemetria rápida e moldura CAD com cantoneiras de latão exibindo o retrato otimizado em fundo dark studio.
-   - Ações principais: **Baixar Currículo (PDF)**, **Visualizar CV (modal de leitura sem download)**, **Explorar GitHub** e controle antecipado do **Modo Sem Aranha (Aviso de Aracnofobia)**.
+   - Status operacional (`SYS_MODEL: GD-2026`), efeito de digitação (*typing*) no subtítulo técnico, barra de telemetria rápida e moldura CAD com cantoneiras de latão e vinheta óptica exibindo o retrato otimizado em fundo dark studio.
+   - Ações principais: **Baixar Currículo (PDF)**, **Visualizar CV (modal de leitura sem download)**, **Explorar GitHub** e controle discreto do **Modo Sem Aranha (Aviso de Aracnofobia — Seção 05)**.
 2. **02 // Ficha Técnica & Formação (Bento Grid)**
-   - Cards assimétricos com efeito *spotlight* metálico reativo ao cursor: `CORE_ENGINE`, `ACADEMIC_SPEC` (Instituto J&F — Germinatech, 2026 – 2028), `LANGUAGE_LEVEL` (Inglês B2) e `TELEMETRY_METRICS` com contadores animados (`240h+`, `13` entidades PostgreSQL, `< 5ms` HikariCP, `08` módulos no arsenal).
+   - Cards assimétricos com acabamento metálico usinado e efeito *spotlight* reativo ao cursor: `CORE_ENGINE`, `ACADEMIC_SPEC` (Instituto J&F — Germinatech, 2026 – 2028), `LANGUAGE_LEVEL` (Inglês B2) e `TELEMETRY_METRICS` com contadores animados (`240h+`, `1.343` req/s verificados k6, `381×` IA PyTorch CPU, `08` módulos no arsenal).
 3. **03 // Case Flagship — Efficientia**
-   - Layout dividido em dois pilares (**Back-End & Cloud** e **Dados, SQL & IA Governada**) conectados por uma régua vetorial SVG em latão, acompanhado de **Modal Bootstrap 5** detalhando as 13 tabelas relacionais, blindagem LGPD (`PBKDF2WithHmacSHA512`, `SHA-256`, `AuthFilter`) e pipeline cloud (`Maven → Docker Tomcat 11 → Render Cloud → Aiven PostgreSQL 14+`).
-4. **04 // O Arsenal Técnico (Viúva Negra 3D + 8 Nós)**
+   - Layout dividido em dois pilares (**Back-End & Cloud** e **Dados, SQL & IA Governada**) conectados por uma régua vetorial SVG em latão, acompanhado de **Modal Bootstrap 5** (`#modalEfficientia`) detalhando as 13 tabelas relacionais, blindagem LGPD (`PBKDF2WithHmacSHA512`, `SHA-256`, `AuthFilter`) e pipeline cloud (`Maven → Docker Tomcat 11 → Render Cloud → Aiven PostgreSQL 14+`).
+4. **04 // Case Flagship — RESONANTIA**
+   - Arena de Combate Rítmico em Vitral Gótico (**Godot 4 WebGL2**, **PyTorch TCN CPU** e **Back-End Java 21 / Spring Boot 3 / Redis 7 / PostgreSQL 16**).
+   - Composição assimétrica com moldura óptica CAD 16:9 da demo jogável 24/7 (com fallback vetorial offline), painel de telemetria k6 (`472,1 ms` em 3 min, speedup horizontal `2,10×` de 1→4 workers com split `3+3+3+3` e `0 DLQ`, deduplicação SHA-256 `6,33 ms p95` em 200 VUs, ranking Redis ZSET `4,52 ms p95` em 300 VUs / `1.343 req/s`), 3 pilares de engenharia e **Modal Bootstrap 5** (`#modalResonantia`) com matriz de carga, pipeline distribuído e links públicos (Demo 24/7, Relatório k6, Vídeo Demo 60s e GitHub).
+5. **05 // O Arsenal Técnico (Viúva Negra 3D + 8 Nós)**
    - Modelo procedural em **Three.js** (fibra de carbono facetada, juntas em latão, ampulheta rubi exclusiva `#C81E3A`, descida animada na teia graduada e paralaxe suave).
    - **Projeção 3D → CSS:** as pontas das 8 patas projetam suas coordenadas em tempo real nas variáveis CSS `--pata-1-x/y` .. `--pata-8-x/y`, mantendo todas as inspeções e tooltips **100% em CSS puro** (`:hover`, `:focus-visible`, `:focus-within`).
-   - **Acessibilidade & Fallback:** botão **Aviso de Aracnofobia** (sincronizado entre o Hero e a Seção 04) que substitui a aranha por um núcleo geométrico CAD limpo (`SAFE_MODE`), suporte a `prefers-reduced-motion` e modo estático SVG via `?static=1`.
-5. **05 // Aquisição, Contato & Rodapé de Telemetria**
-   - CTA final com download e visualização do currículo, navegação rápida, links para repositórios e status operacional.
+   - **Acessibilidade & Fallback:** botão **Aviso de Aracnofobia** (sincronizado entre o Hero e a Seção 05) que substitui a aranha por um núcleo geométrico CAD limpo (`SAFE_MODE`), suporte a `prefers-reduced-motion` e modo estático SVG via `?static=1`.
+6. **06 // Aquisição, Contato & Rodapé de Telemetria**
+   - CTA final com download e visualização do currículo, navegação rápida (`02..05`), links para repositórios (`Efficientia-servlet`, `Resonantia`, Demo 24/7) e status operacional.
 
 ---
 
@@ -39,7 +42,7 @@ Além de portfólio interativo, a página atua como currículo completo com **vi
 | **Tokens** | [`css/tokens.css`](css/tokens.css) | Variáveis `:root` (paleta Carbono `#09090B`, Chassi `#111114`, Titânio `#F4F4F5`, Latão `#D9A441`, Esmeralda `#10B981`, Rubi `#C81E3A`), escala tipográfica fluida (`clamp`) e sobrescrita limpa de tokens do Bootstrap 5. |
 | **Estrutura** | [`css/layout.css`](css/layout.css) | CSS Grid (Hero assimétrico, Bento Grid, Split Grid), Flexbox, responsividade (`1440px` → Tablet → Mobile `390px`) e modais. |
 | **Efeitos** | [`css/effects.css`](css/effects.css) | Sobrescrita controlada sobre Bootstrap 5 (sem `!important`), dot-grid CAD via `::before`/`::after`, cantoneiras de latão, spotlight metálico e tooltips 100% CSS dos 8 nós. |
-| **Animações** | [`js/animations.js`](js/animations.js) | Scroll Reveal progressivo (`IntersectionObserver`), spotlight metálico, efeito *typing*, contadores numéricos e régua lateral `SCROLL_CALIBRATION`. |
+| **Animações** | [`js/animations.js`](js/animations.js) | Scroll Reveal progressivo (`IntersectionObserver`), spotlight metálico, efeito *typing*, contadores formatados PT-BR, barra de progresso no header, barras k6, fallback CAD de preview e régua lateral `SCROLL_CALIBRATION`. |
 | **3D Procedural** | [`js/black-widow-3d.js`](js/black-widow-3d.js) | Cena WebGL em Three.js com iluminação procedural (`PMREM`), projeção 3D → variáveis CSS e controle sincronizado do Modo Sem Aranha. |
 
 ### Tecnologias Utilizadas
@@ -55,7 +58,7 @@ Além de portfólio interativo, a página atua como currículo completo com **vi
 
 ```text
 ODonegatti.github.io/
-├── index.html                        # Estrutura HTML5 semântica + Modais (Efficientia e Visualizador CV)
+├── index.html                        # Estrutura HTML5 semântica + Modais (Efficientia, Resonantia e Visualizador CV)
 ├── README.md                         # Documentação do projeto
 ├── LICENSE                           # Licença MIT
 ├── AGENTS.md                         # Diretrizes arquiteturais do repositório
@@ -95,7 +98,8 @@ Depois, abra no navegador:
 ## Contato
 
 - **GitHub:** [github.com/ODonegatti](https://github.com/ODonegatti)
-- **Projeto Flagship:** [Efficientia-servlet](https://github.com/Efficientia/Efficientia-servlet)
+- **Case Flagship 01:** [Efficientia-servlet](https://github.com/Efficientia/Efficientia-servlet)
+- **Case Flagship 02:** [Resonantia (GitHub)](https://github.com/ODonegatti/resonantia) · [Demo Jogável 24/7](https://odonegatti.github.io/resonantia/)
 - **E-mail:** [gigi.donegatti@gmail.com](mailto:gigi.donegatti@gmail.com)
 
 ---

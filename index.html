@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Giovanni Araujo Donegatti (GD // 26) — Desenvolvedor Back-End Java, Engenharia SQL (PostgreSQL) e Analise de Dados com IA. Portfolio tecnico e curriculo interativo.">
+  <meta name="description" content="Giovanni Araujo Donegatti (GD // 26) — Desenvolvedor Back-End Java (Spring Boot 3 / Jakarta EE), Engenharia SQL (PostgreSQL / Redis) e IA Aplicada com PyTorch. Portfólio técnico e currículo interativo.">
   <meta name="theme-color" content="#09090B">
   <link rel="canonical" href="https://odonegatti.github.io/">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -14,13 +14,13 @@
   <meta property="og:site_name" content="GD // 26 — Giovanni Araujo Donegatti">
   <meta property="og:url" content="https://odonegatti.github.io/">
   <meta property="og:title" content="GD // 26 — Giovanni Araujo Donegatti | Back-End Java, SQL &amp; IA">
-  <meta property="og:description" content="Portfólio técnico e currículo interativo — Desenvolvedor Back-End Java (Jakarta EE / JDBC), Engenharia SQL (PostgreSQL) e Análise de Dados com IA.">
+  <meta property="og:description" content="Portfólio técnico e currículo interativo — Back-End Java 21 (Spring Boot 3 / Jakarta EE), PostgreSQL, Redis, PyTorch CPU e provas de carga k6.">
   <meta property="og:image" content="https://odonegatti.github.io/assets/portrait.jpg">
   <meta property="og:image:alt" content="Retrato de Giovanni Araujo Donegatti — GD // 26">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="GD // 26 — Giovanni Araujo Donegatti | Back-End Java, SQL &amp; IA">
-  <meta name="twitter:description" content="Portfólio técnico e currículo interativo — Back-End Java, Engenharia SQL (PostgreSQL) e Análise de Dados com IA.">
+  <meta name="twitter:description" content="Portfólio técnico e currículo interativo — Back-End Java 21, Engenharia SQL (PostgreSQL / Redis) e IA Aplicada.">
   <meta name="twitter:image" content="https://odonegatti.github.io/assets/portrait.jpg">
 
   <title>GD // 26 — Giovanni Araujo Donegatti | Back-End Java, SQL &amp; IA</title>
@@ -74,6 +74,9 @@
               <a class="nav-link" href="#efficientia" data-section="efficientia">Efficientia</a>
             </li>
             <li class="nav-item">
+              <a class="nav-link" href="#resonantia" data-section="resonantia">Resonantia</a>
+            </li>
+            <li class="nav-item">
               <a class="nav-link" href="#arsenal" data-section="arsenal">Arsenal</a>
             </li>
             <li class="nav-item">
@@ -114,6 +117,10 @@
             </a>
           </div>
         </div>
+      </div>
+
+      <div class="gd-nav-progress" aria-hidden="true">
+        <span class="gd-nav-progress-bar" id="gdNavProgress"></span>
       </div>
     </nav>
   </header>
@@ -191,7 +198,7 @@
             <div class="gd-telemetry-strip gd-reveal" aria-label="Resumo tecnico rapido">
               <span class="gd-telemetry-item">
                 <span class="gd-telemetry-key">STACK:</span>
-                <span class="gd-telemetry-val">JAVA / SQL / PYTHON</span>
+                <span class="gd-telemetry-val">JAVA / SQL / PYTHON / AI</span>
               </span>
               <span class="gd-telemetry-sep" aria-hidden="true"></span>
               <span class="gd-telemetry-item">
@@ -205,24 +212,24 @@
               </span>
             </div>
 
-            <!-- Botao de Aviso de Aracnofobia na Primeira Pagina (Hero) -->
+            <!-- Botao de Aviso de Aracnofobia discreto na Primeira Pagina (Hero) -->
             <div class="gd-reveal">
               <button
                 type="button"
-                class="gd-arachnophobia-btn"
+                class="gd-arachnophobia-btn gd-arachnophobia-btn--subtle"
                 data-arachnophobia-toggle
                 aria-pressed="false"
                 aria-controls="black-widow-canvas">
-                <svg class="gd-arachnophobia-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <svg class="gd-arachnophobia-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                   <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"></path>
                   <line x1="12" y1="9" x2="12" y2="13"></line>
                   <line x1="12" y1="17" x2="12.01" y2="17"></line>
                 </svg>
                 <span
                   class="gd-arachnophobia-text"
-                  data-label-default="AVISO DE ARACNOFOBIA // OCULTAR ARANHA 3D (SEÇÃO 04)"
+                  data-label-default="AVISO DE ARACNOFOBIA // OCULTAR ARANHA 3D (SEÇÃO 05)"
                   data-label-active="MODO SEM ARANHA ATIVO // RESTAURAR ARANHA 3D">
-                  AVISO DE ARACNOFOBIA // OCULTAR ARANHA 3D (SEÇÃO 04)
+                  AVISO DE ARACNOFOBIA // OCULTAR ARANHA 3D (SEÇÃO 05)
                 </span>
               </button>
             </div>
@@ -238,6 +245,7 @@
                   alt="Giovanni Araujo Donegatti — Desenvolvedor Back-End Java, Engenharia SQL e Analise de Dados com IA"
                   loading="eager"
                   decoding="async">
+                <span class="gd-portrait-scrim" aria-hidden="true"></span>
                 <span class="gd-portrait-caption" aria-hidden="true">
                   PORTRAIT_SLOT_01 // GD-2026
                 </span>
@@ -247,7 +255,7 @@
         </div>
       </div>
 
-      <span class="gd-section-index" aria-hidden="true">01 / 05</span>
+      <span class="gd-section-index" aria-hidden="true">01 / 06</span>
     </section>
 
     <!-- ====================================================================
@@ -262,8 +270,10 @@
 
         <div class="gd-bento-grid">
           <!-- Card 1: CORE_ENGINE -->
-          <article class="gd-bento-card gd-bento-card--core gd-spotlight-card gd-reveal">
-            <span class="gd-card-tag">CORE_ENGINE</span>
+          <article class="gd-bento-card gd-bento-card--core gd-spotlight-card gd-reveal" style="--reveal-delay: 0ms;">
+            <div class="gd-card-head">
+              <span class="gd-card-tag">CORE_ENGINE</span>
+            </div>
 
             <div class="gd-core-layout">
               <svg class="gd-core-icon" viewBox="0 0 72 86" fill="none" stroke="#D9A441" stroke-width="2.2" aria-hidden="true">
@@ -277,28 +287,30 @@
               </svg>
 
               <div>
-                <h3 class="h4 mb-2">Arquitetura de Dados, SQL &amp; IA Aplicada</h3>
+                <h3 class="h4 mb-2">Arquitetura Back-End, SQL &amp; IA Aplicada</h3>
                 <p class="mb-0">
-                  Modelagem relacional em PostgreSQL, integridade referencial, otimização
-                  de conexões JDBC e aplicação governada de IA (Gemini) para análise de
-                  dados e auditoria técnica.
+                  Sistemas distribuídos em Java 21 (Spring Boot 3 e Jakarta EE 11), modelagem
+                  relacional em PostgreSQL, filas/cache com Redis e IA aplicada em produção — de
+                  redes neurais em PyTorch CPU a auditoria técnica governada no Gemini.
                 </p>
 
                 <div class="gd-chip-list">
-                  <span class="gd-chip">PostgreSQL 14+</span>
-                  <span class="gd-chip">SQL Analítico</span>
+                  <span class="gd-chip">Java 21 / Spring Boot 3</span>
+                  <span class="gd-chip">PostgreSQL &amp; Redis</span>
                   <span class="gd-chip">Jakarta EE 11</span>
-                  <span class="gd-chip">IA Governada</span>
+                  <span class="gd-chip">PyTorch &amp; IA</span>
                 </div>
               </div>
             </div>
           </article>
 
           <!-- Card 2: ACADEMIC_SPEC -->
-          <article class="gd-bento-card gd-bento-card--academic gd-spotlight-card gd-reveal">
-            <span class="gd-card-tag">ACADEMIC_SPEC</span>
+          <article class="gd-bento-card gd-bento-card--academic gd-spotlight-card gd-reveal" style="--reveal-delay: 70ms;">
+            <div class="gd-card-head">
+              <span class="gd-card-tag">ACADEMIC_SPEC</span>
+            </div>
 
-            <div class="pt-3">
+            <div>
               <h3 class="h5 mb-1">Formação Acadêmica</h3>
               <p class="gd-academic-institution">Instituto J&amp;F — Germinatech</p>
               <p class="small mb-0">
@@ -314,10 +326,12 @@
           </article>
 
           <!-- Card 3: LANGUAGE_LEVEL -->
-          <article class="gd-bento-card gd-bento-card--language gd-spotlight-card gd-reveal">
-            <span class="gd-card-tag">LANGUAGE_LEVEL</span>
+          <article class="gd-bento-card gd-bento-card--language gd-spotlight-card gd-reveal" style="--reveal-delay: 140ms;">
+            <div class="gd-card-head">
+              <span class="gd-card-tag">LANGUAGE_LEVEL</span>
+            </div>
 
-            <div class="pt-2">
+            <div>
               <div class="gd-language-display">
                 INGLÊS <span class="gd-text-brass">B2</span>
               </div>
@@ -329,8 +343,10 @@
           </article>
 
           <!-- Card 4: TELEMETRY_METRICS -->
-          <article class="gd-bento-card gd-bento-card--metrics gd-spotlight-card gd-reveal">
-            <span class="gd-card-tag">TELEMETRY_METRICS</span>
+          <article class="gd-bento-card gd-bento-card--metrics gd-spotlight-card gd-reveal" style="--reveal-delay: 210ms;">
+            <div class="gd-card-head">
+              <span class="gd-card-tag">TELEMETRY_METRICS</span>
+            </div>
 
             <div class="gd-metrics-grid">
               <div class="gd-metric-cell">
@@ -339,13 +355,13 @@
               </div>
 
               <div class="gd-metric-cell">
-                <span class="gd-metric-value" data-counter-target="13">13</span>
-                <span class="gd-metric-label">Entidades PostgreSQL</span>
+                <span class="gd-metric-value" data-counter-target="1343" data-counter-format="pt-BR">1.343</span>
+                <span class="gd-metric-label">Req/s Verificados (k6)</span>
               </div>
 
               <div class="gd-metric-cell">
-                <span class="gd-metric-value" data-counter-target="5" data-counter-prefix="< " data-counter-suffix="ms">&lt; 5ms</span>
-                <span class="gd-metric-label">Latência Pool HikariCP</span>
+                <span class="gd-metric-value" data-counter-target="381" data-counter-suffix="×">381×</span>
+                <span class="gd-metric-label">IA PyTorch CPU vs Real-Time</span>
               </div>
 
               <div class="gd-metric-cell">
@@ -357,7 +373,7 @@
         </div>
       </div>
 
-      <span class="gd-section-index" aria-hidden="true">02 / 05</span>
+      <span class="gd-section-index" aria-hidden="true">02 / 06</span>
     </section>
 
     <!-- ====================================================================
@@ -386,7 +402,7 @@
 
         <div class="gd-split-grid">
           <!-- PILAR A -->
-          <article class="gd-pillar-card gd-spotlight-card gd-reveal">
+          <article class="gd-pillar-card gd-spotlight-card gd-reveal" style="--reveal-delay: 0ms;">
             <div class="gd-pillar-header">
               <h3 class="gd-pillar-title">PILAR A // ENGENHARIA BACK-END &amp; CLOUD</h3>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9A441" stroke-width="1.6" aria-hidden="true">
@@ -429,12 +445,10 @@
               </li>
 
               <li class="gd-pillar-item">
-                <svg class="gd-pillar-icon gd-pillar-icon--brass" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
-                  <rect x="3" y="5" width="22" height="18" rx="2"></rect>
-                  <line x1="3" y1="10" x2="25" y2="10"></line>
-                  <polyline points="11,14 8.5,16.5 11,19"></polyline>
-                  <polyline points="17,14 19.5,16.5 17,19"></polyline>
-                  <line x1="15" y1="13.5" x2="13" y2="19.5"></line>
+                <svg class="gd-pillar-icon gd-pillar-icon--brass" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 3.5 22 6.8v6.1c0 4.9-3.3 9.3-8 11.1-4.7-1.8-8-6.2-8-11.1V6.8L14 3.5Z"></path>
+                  <path d="M10.5 13.8h7"></path>
+                  <path d="M14 10.3v7"></path>
                 </svg>
                 <p class="gd-pillar-item-text">
                   <strong>Resiliência:</strong> ValidadorRegex centralizado e TratadorExcecaoBanco
@@ -531,7 +545,7 @@
           </div>
 
           <!-- PILAR B -->
-          <article class="gd-pillar-card gd-spotlight-card gd-reveal">
+          <article class="gd-pillar-card gd-spotlight-card gd-reveal" style="--reveal-delay: 90ms;">
             <div class="gd-pillar-header">
               <h3 class="gd-pillar-title">PILAR B // DADOS, SQL &amp; IA GOVERNADA</h3>
               <svg width="24" height="26" viewBox="0 0 24 28" fill="none" stroke="#D9A441" stroke-width="1.6" aria-hidden="true">
@@ -619,16 +633,278 @@
         </div>
       </div>
 
-      <span class="gd-section-index" aria-hidden="true">03 / 05</span>
+      <span class="gd-section-index" aria-hidden="true">03 / 06</span>
     </section>
 
     <!-- ====================================================================
-         SECAO 04 — O ARSENAL TECNICO (Viuva Negra CAD + 8 Nos CSS Puro)
+         SECAO 04 — CASE FLAGSHIP RESONANTIA (Viewport CAD + Benchmarks k6)
+         ==================================================================== -->
+    <section id="resonantia" class="gd-section gd-resonantia-section" aria-labelledby="resonantia-title">
+      <div class="gd-section-container">
+        <div class="gd-section-header mb-3 gd-reveal">
+          <span class="gd-eyebrow">[04 // CASE FLAGSHIP · IA MUSICAL, BACK-END DISTRIBUÍDO &amp; WEBGL2]</span>
+          <h2 id="resonantia-title" class="gd-flagship-title">RESONANTIA</h2>
+          <p class="gd-flagship-subtitle">
+            Arena de Combate Rítmico em Vitral Gótico — Godot 4 WebGL2, PyTorch CPU &amp; Back-End Java 21 Escalável
+          </p>
+        </div>
+
+        <div class="gd-role-bar gd-reveal">
+          <span>
+            <span class="gd-role-label">ARQUITETURA:</span>
+            Full-Stack Java 21 (Spring Boot 3), PyTorch CPU &amp; Godot 4 WebGL2
+          </span>
+          <span class="gd-role-sep d-none d-lg-inline" aria-hidden="true">|</span>
+          <span>472,1 ms / 3 min (381× tempo real)</span>
+          <span class="gd-role-sep d-none d-lg-inline" aria-hidden="true">|</span>
+          <span>1.343 req/s · 0 DLQ (k6)</span>
+        </div>
+
+        <!-- Linha Superior Assimetrica: Preview CAD 16:9 + Telemetria k6 -->
+        <div class="gd-resonantia-showcase">
+          <!-- Coluna Esquerda: Moldura Optica CAD da Demo Jogavel -->
+          <article class="gd-resonantia-preview gd-spotlight-card gd-reveal" style="--reveal-delay: 0ms;">
+            <div class="gd-preview-meta">
+              <span class="gd-live-pill">
+                <span class="gd-status-dot" aria-hidden="true"></span>
+                DEMO 24/7 // GODOT 4 WEBGL2
+              </span>
+              <span class="gd-preview-spec">1,10 MB PCK · 5 FAIXAS CC0</span>
+            </div>
+
+            <a
+              class="gd-preview-viewport"
+              href="https://odonegatti.github.io/resonantia/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir demo jogável 24/7 do RESONANTIA em nova aba">
+              <div class="gd-preview-inner">
+                <img
+                  class="gd-preview-img"
+                  src="assets/resonantia-preview.png"
+                  alt="RESONANTIA — Arena de Combate Rítmico em Vitral Gótico em Godot 4 WebGL2"
+                  loading="lazy"
+                  decoding="async"
+                  data-preview-img>
+                <span class="gd-preview-scrim" aria-hidden="true"></span>
+
+                <!-- Fallback CAD Vetorial caso a imagem remota esteja indisponivel -->
+                <div class="gd-preview-fallback" aria-hidden="true">
+                  <svg class="gd-preview-fallback-svg" viewBox="0 0 80 80" fill="none" stroke="#D9A441" stroke-width="1.3">
+                    <circle cx="40" cy="40" r="32" stroke-opacity="0.35"></circle>
+                    <circle cx="40" cy="40" r="22" stroke-dasharray="3 4" stroke-opacity="0.65"></circle>
+                    <polygon points="40,12 64,40 40,68 16,40" stroke-opacity="0.85"></polygon>
+                    <line x1="8" y1="40" x2="72" y2="40" stroke-opacity="0.4"></line>
+                    <line x1="40" y1="8" x2="40" y2="72" stroke-opacity="0.4"></line>
+                    <circle cx="40" cy="40" r="4" fill="#D9A441"></circle>
+                  </svg>
+                  <span class="gd-preview-fallback-title">RESONANTIA // GODOT 4 WEBGL2</span>
+                  <p class="gd-preview-fallback-sub">
+                    Preview remoto indisponível neste ambiente — clique para abrir a arena jogável 24/7.
+                  </p>
+                </div>
+
+                <span class="gd-preview-cta-tag" aria-hidden="true">
+                  JOGAR NO NAVEGADOR
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M8 7h9v9"></path>
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <p class="gd-preview-summary">
+              Transforma qualquer música (<strong>MP3/WAV/OGG</strong>) em uma batalha rítmica
+              determinística no navegador. Uma rede neural própria em <strong>PyTorch</strong>
+              (<code>1,49 MB</code>, <code>358.979</code> parâmetros) roda 100% em CPU orquestrada
+              por <strong>Spring Boot 3 (Java 21)</strong>, <strong>Redis Streams / ZSET</strong>,
+              <strong>PostgreSQL 16</strong> e provada em testes reais com <strong>k6</strong>.
+            </p>
+          </article>
+
+          <!-- Coluna Direita: Painel de Instrumentacao k6 & Escala Horizontal -->
+          <article class="gd-benchmark-panel gd-spotlight-card gd-reveal" style="--reveal-delay: 80ms;">
+            <div class="gd-benchmark-header">
+              <h3 class="gd-benchmark-title">TELEMETRY_BENCHMARKS // K6_VERIFIED</h3>
+              <span class="gd-benchmark-badge">0 DLQ · 100% CACHE HIT</span>
+            </div>
+
+            <div class="gd-kpi-grid">
+              <div class="gd-kpi-cell">
+                <span class="gd-kpi-value" data-counter-target="472.1" data-counter-decimals="1" data-counter-suffix=" ms">472,1 ms</span>
+                <span class="gd-kpi-label">Inferência PyTorch CPU</span>
+                <span class="gd-kpi-sub">3 min de áudio · 381× real-time (4 threads)</span>
+              </div>
+
+              <div class="gd-kpi-cell">
+                <span class="gd-kpi-value" data-counter-target="2.10" data-counter-decimals="2" data-counter-suffix="×">2,10×</span>
+                <span class="gd-kpi-label">Speedup Horizontal</span>
+                <span class="gd-kpi-sub">1 → 4 workers · split exato 3+3+3+3</span>
+              </div>
+
+              <div class="gd-kpi-cell">
+                <span class="gd-kpi-value" data-counter-target="6.33" data-counter-decimals="2" data-counter-suffix=" ms">6,33 ms</span>
+                <span class="gd-kpi-label">Deduplicação SHA-256 p95</span>
+                <span class="gd-kpi-sub">200 VUs · 6.088 uploads · 0 duplicados</span>
+              </div>
+
+              <div class="gd-kpi-cell">
+                <span class="gd-kpi-value" data-counter-target="4.52" data-counter-decimals="2" data-counter-suffix=" ms">4,52 ms</span>
+                <span class="gd-kpi-label">Ranking Redis ZSET p95</span>
+                <span class="gd-kpi-sub">300 VUs · 37.873 reqs · 1.343 req/s</span>
+              </div>
+            </div>
+
+            <!-- Grafico Comparativo Graduado de Escala Horizontal -->
+            <div class="gd-scale-chart" aria-label="Comparativo de escala horizontal de 1 para 4 workers em rajada de 12 musicas MP3 de 120 segundos">
+              <div class="gd-scale-head">
+                <span>ESCALA HORIZONTAL // 12× MP3 120s (REDIS STREAMS)</span>
+                <span class="gd-scale-speedup">SPEEDUP 2,10× · 0 DLQ</span>
+              </div>
+
+              <div class="gd-scale-row">
+                <div class="gd-scale-row-meta">
+                  <span class="gd-scale-bar-key">1 WORKER (BASELINE)</span>
+                  <span class="gd-scale-bar-val">9,87 s · 72,95 faixas/min</span>
+                </div>
+                <div class="gd-scale-track">
+                  <span class="gd-scale-fill gd-scale-fill--baseline" style="--bar-pct: 100%;"></span>
+                </div>
+              </div>
+
+              <div class="gd-scale-row">
+                <div class="gd-scale-row-meta">
+                  <span class="gd-scale-bar-key">4 WORKERS (SPLIT 3+3+3+3)</span>
+                  <span class="gd-scale-bar-val gd-text-brass">4,70 s · 153,19 faixas/min</span>
+                </div>
+                <div class="gd-scale-track">
+                  <span class="gd-scale-fill gd-scale-fill--scaled" style="--bar-pct: 47.6%;"></span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Linha Inferior: 3 Pilares de Engenharia -->
+        <div class="gd-resonantia-pillars">
+          <article class="gd-resonantia-pillar gd-spotlight-card gd-reveal" style="--reveal-delay: 0ms;">
+            <div class="gd-resonantia-pillar-head">
+              <h3 class="gd-resonantia-pillar-code">01 // IA MUSICAL EM CPU</h3>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D9A441" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 12h3l2-6 4 12 3-8 2 2h4"></path>
+              </svg>
+            </div>
+            <h4 class="gd-resonantia-pillar-title">PyTorch TCN Compacta (1,49 MB)</h4>
+            <p class="gd-resonantia-pillar-text">
+              Rede neural própria com <strong>358.979 parâmetros</strong> rodando 100% em CPU sem GPU:
+              Macro-F1 <strong>0,908</strong> em batidas (<code>±70 ms</code>) e <strong>0,999</strong>
+              em ataques (<em>onsets</em>), analisando 3 min de áudio em <strong>472,1 ms</strong>
+              (<code>381×</code> tempo real em 4 threads).
+            </p>
+          </article>
+
+          <article class="gd-resonantia-pillar gd-spotlight-card gd-reveal" style="--reveal-delay: 80ms;">
+            <div class="gd-resonantia-pillar-head">
+              <h3 class="gd-resonantia-pillar-code">02 // ESCALA &amp; PROTEÇÃO</h3>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D9A441" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="7" height="6" rx="1"></rect>
+                <rect x="14" y="4" width="7" height="6" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="6" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="6" rx="1"></rect>
+                <path d="M10 7h4"></path>
+                <path d="M10 17h4"></path>
+                <path d="M6.5 10v4"></path>
+                <path d="M17.5 10v4"></path>
+              </svg>
+            </div>
+            <h4 class="gd-resonantia-pillar-title">Java 21, Spring Boot 3 &amp; Redis 7</h4>
+            <p class="gd-resonantia-pillar-text">
+              Balanceamento exato <code>3+3+3+3</code> via <strong>Redis Streams</strong> (<code>0</code> DLQ),
+              deduplicação <strong>SHA-256</strong> (<code>6.088</code> uploads a <strong>6,33 ms p95</strong>,
+              <code>0</code> jobs duplicados no PostgreSQL 16) e Rate Limit <strong>RFC 7807</strong> +
+              <code>Retry-After</code> (<code>30× 201</code> / <code>45× 429</code>).
+            </p>
+          </article>
+
+          <article class="gd-resonantia-pillar gd-spotlight-card gd-reveal" style="--reveal-delay: 160ms;">
+            <div class="gd-resonantia-pillar-head">
+              <h3 class="gd-resonantia-pillar-code">03 // EXPERIÊNCIA DUAL</h3>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D9A441" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+                <path d="M8 20h8"></path>
+                <path d="M12 16v4"></path>
+                <polygon points="10.5,8 14.5,10 10.5,12" fill="#D9A441" stroke="none"></polygon>
+              </svg>
+            </div>
+            <h4 class="gd-resonantia-pillar-title">Godot 4 WebGL2 + Stack Full-Stack</h4>
+            <p class="gd-resonantia-pillar-text">
+              Demo estática 24/7 no navegador (<code>resonantia.pck</code> de <strong>1,10 MB</strong>,
+              5 faixas CC0 + fallback automático) ou Stack Full-Stack local com sanitização
+              <strong>CDR (<code>ffmpeg</code>)</strong>, streaming <strong>SSE</strong> e painel de
+              <strong>Curadoria Admin</strong>.
+            </p>
+          </article>
+        </div>
+
+        <!-- Faixa de Stack Completa -->
+        <div class="gd-stack-strip gd-reveal" aria-label="Stack tecnologica do RESONANTIA">
+          <span class="gd-stack-strip-label">STACK_SPEC:</span>
+          <span class="gd-chip">Java 21</span>
+          <span class="gd-chip">Spring Boot 3</span>
+          <span class="gd-chip">PostgreSQL 16</span>
+          <span class="gd-chip">Redis 7</span>
+          <span class="gd-chip">Python 3.12</span>
+          <span class="gd-chip">PyTorch</span>
+          <span class="gd-chip">Godot 4 WebGL2</span>
+          <span class="gd-chip">k6</span>
+          <span class="gd-chip">Docker</span>
+          <span class="gd-chip">GitHub Actions</span>
+        </div>
+
+        <div class="gd-flagship-actions gd-reveal">
+          <a
+            class="gd-btn gd-btn--primary"
+            href="https://odonegatti.github.io/resonantia/"
+            target="_blank"
+            rel="noopener noreferrer">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <polygon points="6,4 20,12 6,20"></polygon>
+            </svg>
+            JOGAR DEMO 24/7
+          </a>
+
+          <button
+            type="button"
+            class="gd-btn gd-btn--ghost"
+            data-bs-toggle="modal"
+            data-bs-target="#modalResonantia">
+            INSPECIONAR BENCHMARKS (K6)
+          </button>
+
+          <a
+            class="gd-btn gd-btn--ghost"
+            href="https://github.com/ODonegatti/resonantia"
+            target="_blank"
+            rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+            </svg>
+            VER REPOSITÓRIO (RESONANTIA)
+          </a>
+        </div>
+      </div>
+
+      <span class="gd-section-index" aria-hidden="true">04 / 06</span>
+    </section>
+
+    <!-- ====================================================================
+         SECAO 05 — O ARSENAL TECNICO (Viuva Negra CAD + 8 Nos CSS Puro)
          ==================================================================== -->
     <section id="arsenal" class="gd-section gd-arsenal-section" aria-labelledby="arsenal-title">
       <div class="gd-section-container">
         <div class="gd-section-header gd-section-header--center mb-2 gd-reveal">
-          <span class="gd-eyebrow">[04 // O ARSENAL TÉCNICO]</span>
+          <span class="gd-eyebrow">[05 // O ARSENAL TÉCNICO]</span>
           <h2 id="arsenal-title" class="gd-section-title">ARQUITETURA DE FERRAMENTAS</h2>
           <p class="gd-arsenal-hint mb-2">
             [ PASSE O CURSOR SOBRE OS NÓS DAS EXTREMIDADES PARA INSPECIONAR CADA MÓDULO ]
@@ -896,10 +1172,10 @@
                 JAVA
               </span>
               <div class="gd-node-tooltip" role="tooltip">
-                <span class="gd-node-tooltip-code">NODE_01 // JAVA &amp; JAKARTA EE</span>
+                <span class="gd-node-tooltip-code">NODE_01 // JAVA, SPRING BOOT &amp; JAKARTA EE</span>
                 <p class="gd-node-tooltip-desc">
-                  JDK 21/25, POO sólida, Servlets 6.0, JSP, arquitetura MVC/DAO nativa e
-                  pool de conexões JDBC com HikariCP.
+                  JDK 21/25, Spring Boot 3, Redis Streams/ZSET, Rate Limit RFC 7807,
+                  Servlets 6.0, MVC/DAO nativo e pool JDBC HikariCP.
                 </p>
               </div>
             </div>
@@ -916,10 +1192,10 @@
                 PYTHON
               </span>
               <div class="gd-node-tooltip" role="tooltip">
-                <span class="gd-node-tooltip-code">NODE_02 // PYTHON &amp; DADOS</span>
+                <span class="gd-node-tooltip-code">NODE_02 // PYTHON, PYTORCH &amp; DADOS</span>
                 <p class="gd-node-tooltip-desc">
-                  Automação de scripts, análise exploratória de dados, tratamento estatístico
-                  e prototipação rápida de pipelines.
+                  Redes neurais compactas em PyTorch CPU (TCN de áudio), automação de
+                  scripts, análise exploratória, estatística e pipelines de dados.
                 </p>
               </div>
             </div>
@@ -935,10 +1211,10 @@
                 SQL
               </span>
               <div class="gd-node-tooltip" role="tooltip">
-                <span class="gd-node-tooltip-code">NODE_03 // SQL &amp; POSTGRESQL</span>
+                <span class="gd-node-tooltip-code">NODE_03 // SQL, POSTGRESQL &amp; REDIS</span>
                 <p class="gd-node-tooltip-desc">
-                  Modelagem relacional (DER), DDL/DML, integridade referencial, ENUMs,
-                  constraints CHECK e consultas analíticas.
+                  PostgreSQL 14/16 (DER, DDL/DML, ENUMs, CHECK), deduplicação SHA-256
+                  sem jobs duplicados e cache/rankings em Redis 7.
                 </p>
               </div>
             </div>
@@ -1010,10 +1286,10 @@
                 LINUX
               </span>
               <div class="gd-node-tooltip" role="tooltip">
-                <span class="gd-node-tooltip-code">NODE_07 // LINUX &amp; AMBIENTE DEV</span>
+                <span class="gd-node-tooltip-code">NODE_07 // LINUX, DOCKER &amp; K6</span>
                 <p class="gd-node-tooltip-desc">
-                  Terminal shell, permissões, processos, containerização com Docker e
-                  operação de ambientes de deploy em nuvem.
+                  Shell Linux, Docker Compose, testes de carga k6, GitHub Actions CI/CD,
+                  sanitização FFmpeg e deploy em nuvem.
                 </p>
               </div>
             </div>
@@ -1038,16 +1314,16 @@
         </div>
       </div>
 
-      <span class="gd-section-index" aria-hidden="true">04 / 05</span>
+      <span class="gd-section-index" aria-hidden="true">05 / 06</span>
     </section>
 
     <!-- ====================================================================
-         SECAO 05 — AQUISICAO, CONTATO & RODAPE DE TELEMETRIA
+         SECAO 06 — AQUISICAO, CONTATO & RODAPE DE TELEMETRIA
          ==================================================================== -->
     <footer id="contato" class="gd-section gd-footer-section" aria-labelledby="contato-title">
       <div class="gd-section-container">
         <div class="gd-cta-block gd-reveal">
-          <span class="gd-eyebrow">[ 05 // AQUISIÇÃO &amp; CONTATO ]</span>
+          <span class="gd-eyebrow">[ 06 // AQUISIÇÃO &amp; CONTATO ]</span>
           <h2 id="contato-title" class="gd-cta-title">
             PRONTO PARA ENTRAR EM<br>PRODUÇÃO NA SUA EQUIPE.
           </h2>
@@ -1099,7 +1375,7 @@
             <p class="mb-0 small">Técnico em ADS — Instituto J&amp;F</p>
           </div>
 
-          <!-- Coluna 2: Navegacao Rapida (Correcao 05: 02, 03, 04) -->
+          <!-- Coluna 2: Navegacao Rapida (02..05) -->
           <div class="gd-footer-col">
             <ul class="gd-footer-nav-list">
               <li>
@@ -1115,8 +1391,14 @@
                 </a>
               </li>
               <li>
-                <a class="gd-footer-nav-link" href="#arsenal">
+                <a class="gd-footer-nav-link" href="#resonantia">
                   <span class="gd-footer-nav-num">04</span>
+                  <span>Case Resonantia</span>
+                </a>
+              </li>
+              <li>
+                <a class="gd-footer-nav-link" href="#arsenal">
+                  <span class="gd-footer-nav-num">05</span>
                   <span>Arsenal 3D</span>
                 </a>
               </li>
@@ -1142,6 +1424,24 @@
                   target="_blank"
                   rel="noopener noreferrer">
                   Efficientia-servlet
+                </a>
+              </li>
+              <li>
+                <a
+                  class="gd-footer-ext-link"
+                  href="https://github.com/ODonegatti/resonantia"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Resonantia (GitHub)
+                </a>
+              </li>
+              <li>
+                <a
+                  class="gd-footer-ext-link"
+                  href="https://odonegatti.github.io/resonantia/"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Demo Resonantia 24/7
                 </a>
               </li>
               <li>
@@ -1171,7 +1471,7 @@
         </div>
       </div>
 
-      <span class="gd-section-index" aria-hidden="true">05 / 05</span>
+      <span class="gd-section-index" aria-hidden="true">06 / 06</span>
     </footer>
   </main>
 
@@ -1239,10 +1539,11 @@
               </li>
 
               <li class="gd-security-item">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9A441" stroke-width="1.6" aria-hidden="true">
-                  <rect x="4" y="11" width="16" height="10" rx="2"></rect>
-                  <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                  <circle cx="12" cy="16" r="1.2" fill="#D9A441"></circle>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9A441" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="8" cy="15" r="4"></circle>
+                  <path d="M10.85 12.15 19 4"></path>
+                  <path d="M18 5 20 7"></path>
+                  <path d="M15 8 17 10"></path>
                 </svg>
                 <span>
                   SHA-256 para anonimização indexada de CPF
@@ -1292,6 +1593,178 @@
               target="_blank"
               rel="noopener noreferrer">
               ABRIR REPOSITÓRIO NO GITHUB
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL NATIVO BOOTSTRAP 5 — BENCHMARKS & ARQUITETURA RESONANTIA
+       ====================================================================== -->
+  <div
+    class="modal fade gd-modal"
+    id="modalResonantia"
+    tabindex="-1"
+    aria-labelledby="modalResonantiaTitle"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg gd-modal-dialog gd-modal-dialog--wide">
+      <div class="modal-content">
+        <div class="modal-body">
+          <button
+            type="button"
+            class="gd-modal-close"
+            data-bs-dismiss="modal"
+            aria-label="Fechar especificacoes e benchmarks do Resonantia">
+            [×]
+          </button>
+
+          <span class="gd-eyebrow mb-2">
+            SPEC_SHEET // RESONANTIA · JAVA 21 + PYTORCH CPU + K6
+          </span>
+          <h2 id="modalResonantiaTitle" class="gd-modal-title">
+            BENCHMARKS VERIFICADOS &amp; ARQUITETURA DISTRIBUÍDA
+          </h2>
+
+          <!-- Bloco 01: Matriz de Carga k6 & IA -->
+          <section class="gd-modal-section" aria-label="Matriz de Carga k6 e Inferencia PyTorch">
+            <h3 class="gd-modal-section-title">01 // MATRIZ DE CARGA K6 &amp; IA (MÉTRICAS REAIS)</h3>
+            <div class="gd-benchmark-table-wrap" tabindex="0" role="region" aria-label="Tabela de benchmarks k6 com rolagem horizontal">
+              <table class="gd-benchmark-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Cenário</th>
+                    <th scope="col">Carga</th>
+                    <th scope="col">Resultado Medido</th>
+                    <th scope="col">Integridade</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Escala Horizontal</strong></td>
+                    <td>12× MP3 120s (1 → 4 workers)</td>
+                    <td><span class="gd-benchmark-highlight">9,87 s → 4,70 s (2,10×)</span> · 153,19 faixas/min</td>
+                    <td>Split 3+3+3+3 · 0 DLQ</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Deduplicação SHA-256</strong></td>
+                    <td>200 VUs · 6.088 uploads</td>
+                    <td><span class="gd-benchmark-highlight">6,33 ms p95</span> · 100% cache hit</td>
+                    <td>0 jobs duplicados no PG 16</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Rankings &amp; Rate Limit</strong></td>
+                    <td>300 VUs · 37.873 reqs</td>
+                    <td><span class="gd-benchmark-highlight">4,52 ms p95</span> · 1.343 req/s (ZSET)</td>
+                    <td>30× 201 · 45× 429 (RFC 7807)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>IA Musical PyTorch CPU</strong></td>
+                    <td>Faixa de 3 min (4 threads)</td>
+                    <td><span class="gd-benchmark-highlight">472,1 ms</span> (381× real-time · 1,49 MB)</td>
+                    <td>F1 0,908 beat · 0,999 onset</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Bloco 02: Pipeline Distribuido & Sanitizacao -->
+          <section class="gd-modal-section" aria-label="Pipeline Distribuido e Sanitizacao">
+            <h3 class="gd-modal-section-title">02 // PIPELINE DISTRIBUÍDO &amp; SANITIZAÇÃO</h3>
+            <div class="gd-pipeline-flow">
+              <span class="gd-pipeline-step">MP3 / WAV / OGG</span>
+              <span class="gd-pipeline-arrow" aria-hidden="true">→</span>
+              <span class="gd-pipeline-step">FFmpeg CDR + SHA-256</span>
+              <span class="gd-pipeline-arrow" aria-hidden="true">→</span>
+              <span class="gd-pipeline-step">Redis Streams (3+3+3+3)</span>
+              <span class="gd-pipeline-arrow" aria-hidden="true">→</span>
+              <span class="gd-pipeline-step">PyTorch TCN CPU (472,1 ms)</span>
+              <span class="gd-pipeline-arrow" aria-hidden="true">→</span>
+              <span class="gd-pipeline-step">PostgreSQL 16 + Redis ZSET</span>
+              <span class="gd-pipeline-arrow" aria-hidden="true">→</span>
+              <span class="gd-pipeline-step">SSE / Godot 4 WebGL2</span>
+            </div>
+          </section>
+
+          <!-- Bloco 03: Artefatos e Provas Publicas -->
+          <section class="gd-modal-section" aria-label="Artefatos e Provas Publicas">
+            <h3 class="gd-modal-section-title">03 // ARTEFATOS &amp; PROVAS PÚBLICAS</h3>
+            <div class="gd-evidence-grid">
+              <a
+                class="gd-evidence-link"
+                href="https://github.com/ODonegatti/resonantia/blob/main/loadtests/results/BENCHMARK_REPORT.md"
+                target="_blank"
+                rel="noopener noreferrer">
+                <span>RELATÓRIO K6 (BENCHMARK_REPORT.MD)</span>
+                <svg class="gd-evidence-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M8 7h9v9"></path>
+                </svg>
+              </a>
+
+              <a
+                class="gd-evidence-link"
+                href="https://github.com/ODonegatti/resonantia/blob/main/docs/portfolio/resonantia-demo-60s.mp4"
+                target="_blank"
+                rel="noopener noreferrer">
+                <span>VÍDEO DEMO (60s · MP4)</span>
+                <svg class="gd-evidence-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M8 7h9v9"></path>
+                </svg>
+              </a>
+
+              <a
+                class="gd-evidence-link"
+                href="https://odonegatti.github.io/resonantia/"
+                target="_blank"
+                rel="noopener noreferrer">
+                <span>DEMO JOGÁVEL 24/7 (GITHUB PAGES)</span>
+                <svg class="gd-evidence-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M8 7h9v9"></path>
+                </svg>
+              </a>
+
+              <a
+                class="gd-evidence-link"
+                href="https://github.com/ODonegatti/resonantia"
+                target="_blank"
+                rel="noopener noreferrer">
+                <span>CÓDIGO-FONTE &amp; DOCKER (GITHUB)</span>
+                <svg class="gd-evidence-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M8 7h9v9"></path>
+                </svg>
+              </a>
+            </div>
+          </section>
+
+          <!-- Acoes do Modal -->
+          <div class="gd-modal-actions gd-modal-actions--3col">
+            <button
+              type="button"
+              class="gd-btn gd-btn--ghost"
+              data-bs-dismiss="modal">
+              FECHAR
+            </button>
+
+            <a
+              class="gd-btn gd-btn--ghost"
+              href="https://github.com/ODonegatti/resonantia/blob/main/loadtests/results/BENCHMARK_REPORT.md"
+              target="_blank"
+              rel="noopener noreferrer">
+              RELATÓRIO K6
+            </a>
+
+            <a
+              class="gd-btn gd-btn--primary"
+              href="https://odonegatti.github.io/resonantia/"
+              target="_blank"
+              rel="noopener noreferrer">
+              JOGAR DEMO 24/7
             </a>
           </div>
         </div>
