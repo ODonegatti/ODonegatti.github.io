@@ -42,7 +42,7 @@ Além de portfólio interativo, a página atua como currículo completo com **vi
 | **Tokens** | [`css/tokens.css`](css/tokens.css) | Variáveis `:root` (paleta Carbono `#09090B`, Chassi `#111114`, Titânio `#F4F4F5`, Latão `#D9A441`, Esmeralda `#10B981`, Rubi `#C81E3A`), escala tipográfica fluida (`clamp`) e sobrescrita limpa de tokens do Bootstrap 5. |
 | **Estrutura** | [`css/layout.css`](css/layout.css) | CSS Grid (Hero assimétrico, Bento Grid, Split Grid), Flexbox, responsividade (`1440px` → Tablet → Mobile `390px`) e modais. |
 | **Efeitos** | [`css/effects.css`](css/effects.css) | Sobrescrita controlada sobre Bootstrap 5 (sem `!important`), dot-grid CAD via `::before`/`::after`, cantoneiras de latão, spotlight metálico e tooltips 100% CSS dos 8 nós. |
-| **Animações** | [`js/animations.js`](js/animations.js) | Scroll Reveal progressivo (`IntersectionObserver`), spotlight metálico, efeito *typing*, contadores numéricos e régua lateral `SCROLL_CALIBRATION`. |
+| **Animações** | [`js/animations.js`](js/animations.js) | Scroll Reveal progressivo (`IntersectionObserver`), spotlight metálico, efeito *typing*, contadores formatados PT-BR, barra de progresso no header, barras k6, fallback CAD de preview e régua lateral `SCROLL_CALIBRATION`. |
 | **3D Procedural** | [`js/black-widow-3d.js`](js/black-widow-3d.js) | Cena WebGL em Three.js com iluminação procedural (`PMREM`), projeção 3D → variáveis CSS e controle sincronizado do Modo Sem Aranha. |
 
 ### Tecnologias Utilizadas

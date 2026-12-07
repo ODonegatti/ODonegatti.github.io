@@ -20,6 +20,7 @@
   margin: 0 auto;
   padding: 0 var(--section-pad-x);
   display: flex;
+  flex-wrap: inherit;
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
@@ -38,12 +39,12 @@
   flex-shrink: 0;
 }
 
-/* Barra hairline de progresso de leitura acoplada ao rodape da Navbar */
+/* Barra hairline de progresso de leitura no topo da Navbar (zero conflito com o sublinhado ativo inferior) */
 .gd-nav-progress {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: -1px;
+  top: 0;
   height: var(--nav-progress-height);
   pointer-events: none;
   overflow: hidden;
@@ -246,15 +247,15 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem 1.25rem;
+  gap: 0.5rem 0.85rem;
   margin-top: 0.35rem;
-  padding: 0.72rem 1.1rem;
+  padding: 0.68rem 0.95rem;
   background-color: var(--bg-surface-deep);
   border: var(--hairline-default);
   border-radius: var(--radius-xs);
   font-family: var(--font-mono);
-  font-size: var(--fs-mono-xs);
-  letter-spacing: 0.06em;
+  font-size: clamp(0.625rem, 0.72vw, 0.6875rem);
+  letter-spacing: 0.055em;
   text-transform: uppercase;
 }
 
@@ -723,10 +724,16 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0.65rem;
-  padding: 1.25rem;
+  gap: 0.45rem;
+  padding: 0.75rem 1rem 2.75rem;
   text-align: center;
   pointer-events: none;
+}
+
+.gd-preview-fallback-svg {
+  width: clamp(36px, 5.5vw, 64px);
+  height: auto;
+  flex-shrink: 0;
 }
 
 .gd-preview-fallback-title {
@@ -839,6 +846,7 @@
   font-weight: 700;
   line-height: 1.05;
   color: var(--accent-brass);
+  white-space: nowrap;
 }
 
 .gd-kpi-label {
@@ -1001,7 +1009,7 @@
 }
 
 /* ==========================================================================
-   SECAO 04 — O ARSENAL TECNICO (Palco CAD + 8 Nos Posicionados por Variaveis)
+   SECAO 05 — O ARSENAL TECNICO (Palco CAD + 8 Nos Posicionados por Variaveis)
    ========================================================================== */
 
 .gd-arsenal-section {
@@ -1185,7 +1193,7 @@
 }
 
 /* ==========================================================================
-   SECAO 05 — AQUISICAO, CONTATO & RODAPE DE TELEMETRIA
+   SECAO 06 — AQUISICAO, CONTATO & RODAPE DE TELEMETRIA
    ========================================================================== */
 
 .gd-footer-section {
@@ -1286,15 +1294,27 @@
 }
 
 /* ==========================================================================
-   SECAO 06 — MODAL BOOTSTRAP 5 (ESPECIFICACOES TECNICAS EFFICIENTIA)
+   MODAIS BOOTSTRAP 5 — ESPECIFICACOES TECNICAS (EFFICIENTIA, RESONANTIA & CV)
    ========================================================================== */
 
 .gd-modal-dialog {
   max-width: 780px;
 }
 
+.gd-modal-dialog--wide {
+  max-width: 860px;
+}
+
 .gd-modal-dialog--cv {
   max-width: 960px;
+}
+
+.gd-modal-dialog--wide .gd-modal-section {
+  padding: 0.9rem 0;
+}
+
+.gd-modal-dialog--wide .gd-modal-section-title {
+  margin-bottom: 0.65rem;
 }
 
 .gd-cv-viewer-wrap {
@@ -1396,7 +1416,7 @@
 
 .gd-benchmark-table th,
 .gd-benchmark-table td {
-  padding: 0.65rem 0.8rem;
+  padding: 0.52rem 0.72rem;
   text-align: left;
   border-bottom: var(--hairline-subtle);
   vertical-align: top;
@@ -1504,6 +1524,10 @@
 
 /* Tablet Portrait & Mobile Nav Collapse (<= 991.98px) */
 @media (max-width: 991.98px) {
+  .gd-navbar-inner {
+    row-gap: 0;
+  }
+
   .gd-section {
     min-height: auto;
     padding-top: calc(var(--nav-height) + 2.5rem);
@@ -1684,6 +1708,22 @@
   .gd-evidence-grid,
   .gd-kpi-grid {
     grid-template-columns: 1fr;
+  }
+
+  .gd-preview-cta-tag {
+    right: 0.5rem;
+    bottom: 0.5rem;
+    padding: 0.24rem 0.52rem;
+    font-size: 0.58rem;
+  }
+
+  .gd-preview-fallback {
+    padding: 0.65rem 0.75rem 2.25rem;
+    gap: 0.35rem;
+  }
+
+  .gd-preview-fallback-sub {
+    display: none;
   }
 
   .gd-cv-viewer-wrap {

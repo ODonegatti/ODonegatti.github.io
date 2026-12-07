@@ -26,7 +26,6 @@
   --accent-brass-bright: #E6B75C;
   --accent-brass-dim: rgba(217, 164, 65, 0.48);
   --accent-brass-soft: rgba(217, 164, 65, 0.14);
-  --accent-brass-track: rgba(217, 164, 65, 0.18);
   --accent-brass-glow: rgba(217, 164, 65, 0.28);
 
   --status-emerald: #10B981;
@@ -129,6 +128,7 @@
   --bs-border-color: var(--border-default);
   --bs-link-color: var(--text-titanium);
   --bs-link-hover-color: var(--accent-brass);
+  --bs-code-color: var(--text-titanium);
 }
 
 /* ==========================================================================
@@ -206,6 +206,15 @@ code,
 kbd,
 .font-mono {
   font-family: var(--font-mono);
+}
+
+code {
+  font-size: 0.875em;
+  color: var(--text-titanium);
+  background-color: var(--bg-recessed);
+  border: var(--hairline-subtle);
+  border-radius: 3px;
+  padding: 0.08em 0.34em;
 }
 
 .gd-tabular,

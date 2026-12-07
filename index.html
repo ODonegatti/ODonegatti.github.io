@@ -690,7 +690,7 @@
 
                 <!-- Fallback CAD Vetorial caso a imagem remota esteja indisponivel -->
                 <div class="gd-preview-fallback" aria-hidden="true">
-                  <svg width="78" height="78" viewBox="0 0 80 80" fill="none" stroke="#D9A441" stroke-width="1.3">
+                  <svg class="gd-preview-fallback-svg" viewBox="0 0 80 80" fill="none" stroke="#D9A441" stroke-width="1.3">
                     <circle cx="40" cy="40" r="32" stroke-opacity="0.35"></circle>
                     <circle cx="40" cy="40" r="22" stroke-dasharray="3 4" stroke-opacity="0.65"></circle>
                     <polygon points="40,12 64,40 40,68 16,40" stroke-opacity="0.85"></polygon>
@@ -1609,7 +1609,7 @@
     tabindex="-1"
     aria-labelledby="modalResonantiaTitle"
     aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered modal-lg gd-modal-dialog">
+    <div class="modal-dialog modal-dialog-centered modal-lg gd-modal-dialog gd-modal-dialog--wide">
       <div class="modal-content">
         <div class="modal-body">
           <button
@@ -1630,7 +1630,7 @@
           <!-- Bloco 01: Matriz de Carga k6 & IA -->
           <section class="gd-modal-section" aria-label="Matriz de Carga k6 e Inferencia PyTorch">
             <h3 class="gd-modal-section-title">01 // MATRIZ DE CARGA K6 &amp; IA (MÉTRICAS REAIS)</h3>
-            <div class="gd-benchmark-table-wrap">
+            <div class="gd-benchmark-table-wrap" tabindex="0" role="region" aria-label="Tabela de benchmarks k6 com rolagem horizontal">
               <table class="gd-benchmark-table">
                 <thead>
                   <tr>

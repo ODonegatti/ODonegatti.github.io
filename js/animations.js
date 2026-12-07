@@ -117,10 +117,11 @@
       const decimals = Number(el.dataset.counterDecimals || 0);
       const useLocale = el.dataset.counterFormat === 'pt-BR';
       const duration = 1100;
-      const startTime = performance.now();
+      let startTime = 0;
 
       const tick = (now) => {
-        const progress = Math.min((now - startTime) / duration, 1);
+        if (!startTime) startTime = now;
+        const progress = Math.max(0, Math.min((now - startTime) / duration, 1));
         const eased = 1 - Math.pow(1 - progress, 3);
         const current = progress < 1 ? target * eased : target;
         const formatted = formatCounterValue(current, decimals, pad, useLocale);
@@ -236,19 +237,22 @@
     window.addEventListener('resize', scheduleUpdate, { passive: true });
     updateScrollState();
 
-    // Fecha o menu colapsado no mobile ao clicar em qualquer link
+    // Atualiza estado ativo ao clicar e fecha o menu colapsado no mobile
     const collapseEl = document.getElementById('gdNavbarCollapse');
-    if (collapseEl && window.bootstrap && window.bootstrap.Collapse) {
-      navLinks.forEach((link) => {
-        link.addEventListener('click', () => {
-          setActive(link.dataset.section || '');
-          if (collapseEl.classList.contains('show')) {
-            const instance = window.bootstrap.Collapse.getOrCreateInstance(collapseEl);
-            instance.hide();
-          }
-        });
+    navLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        setActive(link.dataset.section || '');
+        if (
+          collapseEl &&
+          collapseEl.classList.contains('show') &&
+          window.bootstrap &&
+          window.bootstrap.Collapse
+        ) {
+          const instance = window.bootstrap.Collapse.getOrCreateInstance(collapseEl);
+          instance.hide();
+        }
       });
-    }
+    });
   }
 
   /* ------------------------------------------------------------------------

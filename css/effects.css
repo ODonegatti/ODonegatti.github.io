@@ -56,7 +56,7 @@
   left: -0.95rem;
 }
 
-/* Micro-regua de telemetria embaixo de 01/05 .. 05/05 via ::after */
+/* Micro-regua de telemetria embaixo de 01/06 .. 06/06 via ::after */
 .gd-section-index::after {
   content: '';
   display: block;
@@ -674,6 +674,7 @@
 
 .gd-evidence-arrow {
   color: var(--accent-brass);
+  flex-shrink: 0;
   transition: transform var(--dur-fast) var(--ease-precision);
 }
 
@@ -681,7 +682,7 @@
   transform: translate(2px, -2px);
 }
 
-/* --- 8. Secao 04 Arsenal — Modo 3D Fase 2, Aviso de Aracnofobia & Tooltips 100% CSS --- */
+/* --- 8. Secao 05 Arsenal — Modo 3D Fase 2, Aviso de Aracnofobia & Tooltips 100% CSS --- */
 .gd-arachnophobia-btn {
   display: inline-flex;
   align-items: center;
@@ -711,7 +712,6 @@
   border-color: var(--accent-brass);
   color: var(--text-titanium);
   box-shadow: 0 0 18px -6px var(--accent-brass-glow);
-  outline: none;
 }
 
 .gd-arachnophobia-btn[aria-pressed="true"] {
@@ -1016,7 +1016,7 @@
   }
 }
 
-/* --- 9. Secao 05 Contato & Rodape — Brilho Ambiental em Latao --- */
+/* --- 9. Secao 06 Contato & Rodape — Brilho Ambiental em Latao --- */
 .gd-footer-section {
   background-image: radial-gradient(
     55% 38% at 50% 24%,
@@ -1120,6 +1120,15 @@
   padding: clamp(1.6rem, 3vw, 2.4rem);
 }
 
+.gd-page .gd-modal .gd-modal-dialog--wide .modal-body {
+  padding: clamp(1.25rem, 2.2vw, 1.85rem);
+}
+
+.gd-page .gd-modal .gd-eyebrow {
+  display: block;
+  padding-right: 3rem;
+}
+
 .gd-page .gd-modal .modal-body::before {
   bottom: 0.7rem;
   left: 0.7rem;
@@ -1150,7 +1159,6 @@
 .gd-modal-close:hover,
 .gd-modal-close:focus-visible {
   color: var(--accent-brass);
-  outline: none;
 }
 
 .gd-modal-title {
@@ -1159,6 +1167,11 @@
   text-transform: uppercase;
   margin-bottom: 1.25rem;
   padding-right: 2.5rem;
+}
+
+.gd-modal-dialog--wide .gd-modal-title {
+  font-size: clamp(1.25rem, 2.1vw, 1.78rem);
+  margin-bottom: 0.85rem;
 }
 
 .gd-security-meta {
