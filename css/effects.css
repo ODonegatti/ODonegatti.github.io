@@ -90,6 +90,25 @@
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: var(--hairline-default);
+  transition: background-color var(--dur-base) var(--ease-precision),
+              border-color var(--dur-base) var(--ease-precision),
+              box-shadow var(--dur-base) var(--ease-precision);
+}
+
+.gd-page .gd-navbar.navbar.is-scrolled {
+  background-color: var(--bg-glass-nav-scrolled);
+  border-bottom-color: rgba(244, 244, 245, 0.2);
+  box-shadow: 0 14px 36px -20px rgba(0, 0, 0, 0.9);
+}
+
+.gd-nav-progress-bar {
+  background: linear-gradient(
+    90deg,
+    rgba(217, 164, 65, 0.42),
+    var(--accent-brass) 75%,
+    var(--accent-brass-bright)
+  );
+  will-change: transform;
 }
 
 .gd-page .gd-navbar .navbar-brand {
@@ -145,6 +164,7 @@
 
   .gd-page .gd-navbar .nav-link {
     padding: 1.5rem 0.15rem;
+    white-space: nowrap;
   }
 
   .gd-page .gd-navbar .nav-link::after {
@@ -224,6 +244,10 @@
 .gd-btn:focus-visible {
   outline: 2px solid var(--accent-brass);
   outline-offset: 2px;
+}
+
+.gd-btn:active {
+  transform: translateY(0) scale(0.986);
 }
 
 .gd-btn--sm {
@@ -353,9 +377,24 @@
   background-size: 16px 16px;
 }
 
+.gd-portrait-frame {
+  box-shadow: var(--inset-specular);
+  background-image: var(--surface-sheen);
+}
+
 .gd-portrait-img {
   transition: transform var(--dur-slow) var(--ease-precision),
               filter var(--dur-base) var(--ease-precision);
+}
+
+.gd-portrait-scrim {
+  background: linear-gradient(
+    to top,
+    rgba(9, 9, 11, 0.88) 0%,
+    rgba(9, 9, 11, 0.28) 28%,
+    transparent 56%
+  );
+  box-shadow: inset 0 0 0 1px rgba(244, 244, 245, 0.08);
 }
 
 .gd-portrait-frame:hover .gd-portrait-img {
@@ -397,15 +436,27 @@
   opacity: 1;
 }
 
+/* Acabamento metalico usinado nos chassis de card (filete especular 1px + sheen) */
+.gd-bento-card,
+.gd-pillar-card,
+.gd-resonantia-preview,
+.gd-benchmark-panel,
+.gd-resonantia-pillar {
+  box-shadow: var(--inset-specular);
+  background-image: var(--surface-sheen);
+}
+
 /* Card CORE_ENGINE com brilho metalico permanente superior esquerdo (Print 02) */
 .gd-bento-card--core {
   border-color: var(--border-brass);
-  background-image: radial-gradient(
-    360px 180px at 14% 0%,
-    rgba(217, 164, 65, 0.24),
-    rgba(217, 164, 65, 0.04) 55%,
-    transparent 80%
-  );
+  background-image:
+    radial-gradient(
+      360px 180px at 14% 0%,
+      rgba(217, 164, 65, 0.24),
+      rgba(217, 164, 65, 0.04) 55%,
+      transparent 80%
+    ),
+    var(--surface-sheen);
 }
 
 .gd-bento-card--core::after {
@@ -493,6 +544,143 @@
   color: var(--accent-brass);
 }
 
+/* --- 7b. Secao 04 Resonantia — Moldura CAD, Barras k6 & Fallback --- */
+.gd-preview-viewport::before,
+.gd-preview-viewport::after,
+.gd-preview-inner::before,
+.gd-preview-inner::after {
+  content: '';
+  position: absolute;
+  width: var(--bracket-size);
+  height: var(--bracket-size);
+  border-color: var(--accent-brass);
+  border-style: solid;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.gd-preview-viewport::before {
+  top: 0.55rem;
+  left: 0.55rem;
+  border-width: var(--bracket-weight) 0 0 var(--bracket-weight);
+}
+
+.gd-preview-viewport::after {
+  top: 0.55rem;
+  right: 0.55rem;
+  border-width: var(--bracket-weight) var(--bracket-weight) 0 0;
+}
+
+.gd-preview-inner::before {
+  bottom: 0;
+  left: 0;
+  border-width: 0 0 var(--bracket-weight) var(--bracket-weight);
+}
+
+.gd-preview-inner::after {
+  bottom: 0;
+  right: 0;
+  border-width: 0 var(--bracket-weight) var(--bracket-weight) 0;
+}
+
+.gd-preview-img {
+  transition: transform var(--dur-slow) var(--ease-precision),
+              opacity var(--dur-base) var(--ease-precision);
+}
+
+.gd-preview-viewport:hover .gd-preview-img,
+.gd-preview-viewport:focus-visible .gd-preview-img {
+  transform: scale(1.025);
+}
+
+.gd-preview-scrim {
+  background: linear-gradient(
+    to top,
+    rgba(9, 9, 11, 0.78) 0%,
+    rgba(9, 9, 11, 0.16) 36%,
+    rgba(9, 9, 11, 0.08) 100%
+  );
+}
+
+.gd-preview-fallback {
+  opacity: 0;
+  visibility: hidden;
+  background-color: var(--bg-recessed);
+  background-image:
+    linear-gradient(to right, rgba(244, 244, 245, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 244, 245, 0.04) 1px, transparent 1px);
+  background-size: 18px 18px;
+  transition: opacity var(--dur-base) var(--ease-precision);
+}
+
+.gd-preview-viewport.is-fallback .gd-preview-img {
+  opacity: 0;
+}
+
+.gd-preview-viewport.is-fallback .gd-preview-fallback {
+  opacity: 1;
+  visibility: visible;
+}
+
+.gd-preview-cta-tag {
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: border-color var(--dur-fast) var(--ease-precision),
+              color var(--dur-fast) var(--ease-precision),
+              background-color var(--dur-fast) var(--ease-precision);
+}
+
+.gd-preview-viewport:hover .gd-preview-cta-tag,
+.gd-preview-viewport:focus-visible .gd-preview-cta-tag {
+  border-color: var(--accent-brass);
+  background-color: rgba(217, 164, 65, 0.16);
+  color: var(--accent-brass-bright);
+}
+
+.gd-scale-fill--baseline {
+  background: linear-gradient(90deg, rgba(244, 244, 245, 0.2), rgba(244, 244, 245, 0.4));
+}
+
+.gd-scale-fill--scaled {
+  background: linear-gradient(
+    90deg,
+    rgba(217, 164, 65, 0.55),
+    var(--accent-brass) 70%,
+    var(--accent-brass-bright)
+  );
+}
+
+.js-anim-ready .gd-scale-chart .gd-scale-fill {
+  transform: scaleX(0);
+  transition: transform 880ms var(--ease-precision);
+}
+
+.js-anim-ready .gd-scale-chart.is-animated .gd-scale-fill {
+  transform: scaleX(1);
+}
+
+.gd-evidence-link {
+  transition: border-color var(--dur-fast) var(--ease-precision),
+              color var(--dur-fast) var(--ease-precision),
+              background-color var(--dur-fast) var(--ease-precision);
+}
+
+.gd-evidence-link:hover,
+.gd-evidence-link:focus-visible {
+  border-color: var(--accent-brass);
+  color: var(--accent-brass);
+  background-color: var(--accent-brass-soft);
+}
+
+.gd-evidence-arrow {
+  color: var(--accent-brass);
+  transition: transform var(--dur-fast) var(--ease-precision);
+}
+
+.gd-evidence-link:hover .gd-evidence-arrow {
+  transform: translate(2px, -2px);
+}
+
 /* --- 8. Secao 04 Arsenal — Modo 3D Fase 2, Aviso de Aracnofobia & Tooltips 100% CSS --- */
 .gd-arachnophobia-btn {
   display: inline-flex;
@@ -534,6 +722,34 @@
 
 .gd-arachnophobia-btn[aria-pressed="true"] .gd-arachnophobia-icon {
   color: var(--status-emerald);
+}
+
+/* Variante discreta no Hero: preserva acessibilidade sem competir com o CTA principal */
+.gd-arachnophobia-btn--subtle {
+  margin-top: 0;
+  padding: 0.38rem 0.78rem;
+  background-color: var(--bg-recessed);
+  border-color: var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.65rem;
+}
+
+.gd-arachnophobia-btn--subtle .gd-arachnophobia-icon {
+  color: var(--accent-brass);
+}
+
+.gd-arachnophobia-btn--subtle:hover,
+.gd-arachnophobia-btn--subtle:focus-visible {
+  background-color: rgba(217, 164, 65, 0.08);
+  border-color: var(--border-brass);
+  color: var(--text-titanium);
+  box-shadow: none;
+}
+
+.gd-arachnophobia-btn--subtle[aria-pressed="true"] {
+  background-color: var(--status-emerald-soft);
+  border-color: var(--status-emerald-border);
+  color: var(--text-titanium);
 }
 
 .gd-safe-cad-layer {
@@ -974,6 +1190,7 @@
   transform: translateY(18px);
   transition: opacity var(--dur-slow) var(--ease-precision),
               transform var(--dur-slow) var(--ease-precision);
+  transition-delay: var(--reveal-delay, 0ms);
 }
 
 .js-anim-ready .gd-reveal.is-visible {
@@ -995,6 +1212,12 @@
   .js-anim-ready .gd-reveal {
     opacity: 1;
     transform: none;
+    transition: none;
+    transition-delay: 0ms;
+  }
+
+  .js-anim-ready .gd-scale-chart .gd-scale-fill {
+    transform: scaleX(1);
     transition: none;
   }
 }
