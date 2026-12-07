@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Giovanni Araujo Donegatti (GD // 26) — Desenvolvedor Back-End Java, Engenharia SQL (PostgreSQL) e Analise de Dados com IA. Portfolio tecnico e curriculo interativo.">
+  <meta name="description" content="Giovanni Araujo Donegatti (GD // 26) — Desenvolvedor Back-End Java (Spring Boot 3 / Jakarta EE), Engenharia SQL (PostgreSQL / Redis) e IA Aplicada com PyTorch. Portfólio técnico e currículo interativo.">
   <meta name="theme-color" content="#09090B">
   <link rel="canonical" href="https://odonegatti.github.io/">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -14,13 +14,13 @@
   <meta property="og:site_name" content="GD // 26 — Giovanni Araujo Donegatti">
   <meta property="og:url" content="https://odonegatti.github.io/">
   <meta property="og:title" content="GD // 26 — Giovanni Araujo Donegatti | Back-End Java, SQL &amp; IA">
-  <meta property="og:description" content="Portfólio técnico e currículo interativo — Desenvolvedor Back-End Java (Jakarta EE / JDBC), Engenharia SQL (PostgreSQL) e Análise de Dados com IA.">
+  <meta property="og:description" content="Portfólio técnico e currículo interativo — Back-End Java 21 (Spring Boot 3 / Jakarta EE), PostgreSQL, Redis, PyTorch CPU e provas de carga k6.">
   <meta property="og:image" content="https://odonegatti.github.io/assets/portrait.jpg">
   <meta property="og:image:alt" content="Retrato de Giovanni Araujo Donegatti — GD // 26">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="GD // 26 — Giovanni Araujo Donegatti | Back-End Java, SQL &amp; IA">
-  <meta name="twitter:description" content="Portfólio técnico e currículo interativo — Back-End Java, Engenharia SQL (PostgreSQL) e Análise de Dados com IA.">
+  <meta name="twitter:description" content="Portfólio técnico e currículo interativo — Back-End Java 21, Engenharia SQL (PostgreSQL / Redis) e IA Aplicada.">
   <meta name="twitter:image" content="https://odonegatti.github.io/assets/portrait.jpg">
 
   <title>GD // 26 — Giovanni Araujo Donegatti | Back-End Java, SQL &amp; IA</title>
@@ -74,6 +74,9 @@
               <a class="nav-link" href="#efficientia" data-section="efficientia">Efficientia</a>
             </li>
             <li class="nav-item">
+              <a class="nav-link" href="#resonantia" data-section="resonantia">Resonantia</a>
+            </li>
+            <li class="nav-item">
               <a class="nav-link" href="#arsenal" data-section="arsenal">Arsenal</a>
             </li>
             <li class="nav-item">
@@ -114,6 +117,10 @@
             </a>
           </div>
         </div>
+      </div>
+
+      <div class="gd-nav-progress" aria-hidden="true">
+        <span class="gd-nav-progress-bar" id="gdNavProgress"></span>
       </div>
     </nav>
   </header>
@@ -191,7 +198,7 @@
             <div class="gd-telemetry-strip gd-reveal" aria-label="Resumo tecnico rapido">
               <span class="gd-telemetry-item">
                 <span class="gd-telemetry-key">STACK:</span>
-                <span class="gd-telemetry-val">JAVA / SQL / PYTHON</span>
+                <span class="gd-telemetry-val">JAVA / SQL / PYTHON / AI</span>
               </span>
               <span class="gd-telemetry-sep" aria-hidden="true"></span>
               <span class="gd-telemetry-item">
@@ -205,24 +212,24 @@
               </span>
             </div>
 
-            <!-- Botao de Aviso de Aracnofobia na Primeira Pagina (Hero) -->
+            <!-- Botao de Aviso de Aracnofobia discreto na Primeira Pagina (Hero) -->
             <div class="gd-reveal">
               <button
                 type="button"
-                class="gd-arachnophobia-btn"
+                class="gd-arachnophobia-btn gd-arachnophobia-btn--subtle"
                 data-arachnophobia-toggle
                 aria-pressed="false"
                 aria-controls="black-widow-canvas">
-                <svg class="gd-arachnophobia-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <svg class="gd-arachnophobia-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                   <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"></path>
                   <line x1="12" y1="9" x2="12" y2="13"></line>
                   <line x1="12" y1="17" x2="12.01" y2="17"></line>
                 </svg>
                 <span
                   class="gd-arachnophobia-text"
-                  data-label-default="AVISO DE ARACNOFOBIA // OCULTAR ARANHA 3D (SEÇÃO 04)"
+                  data-label-default="AVISO DE ARACNOFOBIA // OCULTAR ARANHA 3D (SEÇÃO 05)"
                   data-label-active="MODO SEM ARANHA ATIVO // RESTAURAR ARANHA 3D">
-                  AVISO DE ARACNOFOBIA // OCULTAR ARANHA 3D (SEÇÃO 04)
+                  AVISO DE ARACNOFOBIA // OCULTAR ARANHA 3D (SEÇÃO 05)
                 </span>
               </button>
             </div>
@@ -238,6 +245,7 @@
                   alt="Giovanni Araujo Donegatti — Desenvolvedor Back-End Java, Engenharia SQL e Analise de Dados com IA"
                   loading="eager"
                   decoding="async">
+                <span class="gd-portrait-scrim" aria-hidden="true"></span>
                 <span class="gd-portrait-caption" aria-hidden="true">
                   PORTRAIT_SLOT_01 // GD-2026
                 </span>
@@ -247,7 +255,7 @@
         </div>
       </div>
 
-      <span class="gd-section-index" aria-hidden="true">01 / 05</span>
+      <span class="gd-section-index" aria-hidden="true">01 / 06</span>
     </section>
 
     <!-- ====================================================================
@@ -262,8 +270,10 @@
 
         <div class="gd-bento-grid">
           <!-- Card 1: CORE_ENGINE -->
-          <article class="gd-bento-card gd-bento-card--core gd-spotlight-card gd-reveal">
-            <span class="gd-card-tag">CORE_ENGINE</span>
+          <article class="gd-bento-card gd-bento-card--core gd-spotlight-card gd-reveal" style="--reveal-delay: 0ms;">
+            <div class="gd-card-head">
+              <span class="gd-card-tag">CORE_ENGINE</span>
+            </div>
 
             <div class="gd-core-layout">
               <svg class="gd-core-icon" viewBox="0 0 72 86" fill="none" stroke="#D9A441" stroke-width="2.2" aria-hidden="true">
@@ -277,28 +287,30 @@
               </svg>
 
               <div>
-                <h3 class="h4 mb-2">Arquitetura de Dados, SQL &amp; IA Aplicada</h3>
+                <h3 class="h4 mb-2">Arquitetura Back-End, SQL &amp; IA Aplicada</h3>
                 <p class="mb-0">
-                  Modelagem relacional em PostgreSQL, integridade referencial, otimização
-                  de conexões JDBC e aplicação governada de IA (Gemini) para análise de
-                  dados e auditoria técnica.
+                  Sistemas distribuídos em Java 21 (Spring Boot 3 e Jakarta EE 11), modelagem
+                  relacional em PostgreSQL, filas/cache com Redis e IA aplicada em produção — de
+                  redes neurais em PyTorch CPU a auditoria técnica governada no Gemini.
                 </p>
 
                 <div class="gd-chip-list">
-                  <span class="gd-chip">PostgreSQL 14+</span>
-                  <span class="gd-chip">SQL Analítico</span>
+                  <span class="gd-chip">Java 21 / Spring Boot 3</span>
+                  <span class="gd-chip">PostgreSQL &amp; Redis</span>
                   <span class="gd-chip">Jakarta EE 11</span>
-                  <span class="gd-chip">IA Governada</span>
+                  <span class="gd-chip">PyTorch &amp; IA</span>
                 </div>
               </div>
             </div>
           </article>
 
           <!-- Card 2: ACADEMIC_SPEC -->
-          <article class="gd-bento-card gd-bento-card--academic gd-spotlight-card gd-reveal">
-            <span class="gd-card-tag">ACADEMIC_SPEC</span>
+          <article class="gd-bento-card gd-bento-card--academic gd-spotlight-card gd-reveal" style="--reveal-delay: 70ms;">
+            <div class="gd-card-head">
+              <span class="gd-card-tag">ACADEMIC_SPEC</span>
+            </div>
 
-            <div class="pt-3">
+            <div>
               <h3 class="h5 mb-1">Formação Acadêmica</h3>
               <p class="gd-academic-institution">Instituto J&amp;F — Germinatech</p>
               <p class="small mb-0">
@@ -314,10 +326,12 @@
           </article>
 
           <!-- Card 3: LANGUAGE_LEVEL -->
-          <article class="gd-bento-card gd-bento-card--language gd-spotlight-card gd-reveal">
-            <span class="gd-card-tag">LANGUAGE_LEVEL</span>
+          <article class="gd-bento-card gd-bento-card--language gd-spotlight-card gd-reveal" style="--reveal-delay: 140ms;">
+            <div class="gd-card-head">
+              <span class="gd-card-tag">LANGUAGE_LEVEL</span>
+            </div>
 
-            <div class="pt-2">
+            <div>
               <div class="gd-language-display">
                 INGLÊS <span class="gd-text-brass">B2</span>
               </div>
@@ -329,8 +343,10 @@
           </article>
 
           <!-- Card 4: TELEMETRY_METRICS -->
-          <article class="gd-bento-card gd-bento-card--metrics gd-spotlight-card gd-reveal">
-            <span class="gd-card-tag">TELEMETRY_METRICS</span>
+          <article class="gd-bento-card gd-bento-card--metrics gd-spotlight-card gd-reveal" style="--reveal-delay: 210ms;">
+            <div class="gd-card-head">
+              <span class="gd-card-tag">TELEMETRY_METRICS</span>
+            </div>
 
             <div class="gd-metrics-grid">
               <div class="gd-metric-cell">
@@ -339,13 +355,13 @@
               </div>
 
               <div class="gd-metric-cell">
-                <span class="gd-metric-value" data-counter-target="13">13</span>
-                <span class="gd-metric-label">Entidades PostgreSQL</span>
+                <span class="gd-metric-value" data-counter-target="1343" data-counter-format="pt-BR">1.343</span>
+                <span class="gd-metric-label">Req/s Verificados (k6)</span>
               </div>
 
               <div class="gd-metric-cell">
-                <span class="gd-metric-value" data-counter-target="5" data-counter-prefix="< " data-counter-suffix="ms">&lt; 5ms</span>
-                <span class="gd-metric-label">Latência Pool HikariCP</span>
+                <span class="gd-metric-value" data-counter-target="381" data-counter-suffix="×">381×</span>
+                <span class="gd-metric-label">IA PyTorch CPU vs Real-Time</span>
               </div>
 
               <div class="gd-metric-cell">
@@ -357,7 +373,7 @@
         </div>
       </div>
 
-      <span class="gd-section-index" aria-hidden="true">02 / 05</span>
+      <span class="gd-section-index" aria-hidden="true">02 / 06</span>
     </section>
 
     <!-- ====================================================================
@@ -386,7 +402,7 @@
 
         <div class="gd-split-grid">
           <!-- PILAR A -->
-          <article class="gd-pillar-card gd-spotlight-card gd-reveal">
+          <article class="gd-pillar-card gd-spotlight-card gd-reveal" style="--reveal-delay: 0ms;">
             <div class="gd-pillar-header">
               <h3 class="gd-pillar-title">PILAR A // ENGENHARIA BACK-END &amp; CLOUD</h3>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9A441" stroke-width="1.6" aria-hidden="true">
@@ -429,12 +445,10 @@
               </li>
 
               <li class="gd-pillar-item">
-                <svg class="gd-pillar-icon gd-pillar-icon--brass" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
-                  <rect x="3" y="5" width="22" height="18" rx="2"></rect>
-                  <line x1="3" y1="10" x2="25" y2="10"></line>
-                  <polyline points="11,14 8.5,16.5 11,19"></polyline>
-                  <polyline points="17,14 19.5,16.5 17,19"></polyline>
-                  <line x1="15" y1="13.5" x2="13" y2="19.5"></line>
+                <svg class="gd-pillar-icon gd-pillar-icon--brass" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 3.5 22 6.8v6.1c0 4.9-3.3 9.3-8 11.1-4.7-1.8-8-6.2-8-11.1V6.8L14 3.5Z"></path>
+                  <path d="M10.5 13.8h7"></path>
+                  <path d="M14 10.3v7"></path>
                 </svg>
                 <p class="gd-pillar-item-text">
                   <strong>Resiliência:</strong> ValidadorRegex centralizado e TratadorExcecaoBanco
@@ -531,7 +545,7 @@
           </div>
 
           <!-- PILAR B -->
-          <article class="gd-pillar-card gd-spotlight-card gd-reveal">
+          <article class="gd-pillar-card gd-spotlight-card gd-reveal" style="--reveal-delay: 90ms;">
             <div class="gd-pillar-header">
               <h3 class="gd-pillar-title">PILAR B // DADOS, SQL &amp; IA GOVERNADA</h3>
               <svg width="24" height="26" viewBox="0 0 24 28" fill="none" stroke="#D9A441" stroke-width="1.6" aria-hidden="true">
@@ -619,16 +633,16 @@
         </div>
       </div>
 
-      <span class="gd-section-index" aria-hidden="true">03 / 05</span>
+      <span class="gd-section-index" aria-hidden="true">03 / 06</span>
     </section>
 
     <!-- ====================================================================
-         SECAO 04 — O ARSENAL TECNICO (Viuva Negra CAD + 8 Nos CSS Puro)
+         SECAO 05 — O ARSENAL TECNICO (Viuva Negra CAD + 8 Nos CSS Puro)
          ==================================================================== -->
     <section id="arsenal" class="gd-section gd-arsenal-section" aria-labelledby="arsenal-title">
       <div class="gd-section-container">
         <div class="gd-section-header gd-section-header--center mb-2 gd-reveal">
-          <span class="gd-eyebrow">[04 // O ARSENAL TÉCNICO]</span>
+          <span class="gd-eyebrow">[05 // O ARSENAL TÉCNICO]</span>
           <h2 id="arsenal-title" class="gd-section-title">ARQUITETURA DE FERRAMENTAS</h2>
           <p class="gd-arsenal-hint mb-2">
             [ PASSE O CURSOR SOBRE OS NÓS DAS EXTREMIDADES PARA INSPECIONAR CADA MÓDULO ]
@@ -896,10 +910,10 @@
                 JAVA
               </span>
               <div class="gd-node-tooltip" role="tooltip">
-                <span class="gd-node-tooltip-code">NODE_01 // JAVA &amp; JAKARTA EE</span>
+                <span class="gd-node-tooltip-code">NODE_01 // JAVA, SPRING BOOT &amp; JAKARTA EE</span>
                 <p class="gd-node-tooltip-desc">
-                  JDK 21/25, POO sólida, Servlets 6.0, JSP, arquitetura MVC/DAO nativa e
-                  pool de conexões JDBC com HikariCP.
+                  JDK 21/25, Spring Boot 3, Redis Streams/ZSET, Rate Limit RFC 7807,
+                  Servlets 6.0, MVC/DAO nativo e pool JDBC HikariCP.
                 </p>
               </div>
             </div>
@@ -916,10 +930,10 @@
                 PYTHON
               </span>
               <div class="gd-node-tooltip" role="tooltip">
-                <span class="gd-node-tooltip-code">NODE_02 // PYTHON &amp; DADOS</span>
+                <span class="gd-node-tooltip-code">NODE_02 // PYTHON, PYTORCH &amp; DADOS</span>
                 <p class="gd-node-tooltip-desc">
-                  Automação de scripts, análise exploratória de dados, tratamento estatístico
-                  e prototipação rápida de pipelines.
+                  Redes neurais compactas em PyTorch CPU (TCN de áudio), automação de
+                  scripts, análise exploratória, estatística e pipelines de dados.
                 </p>
               </div>
             </div>
@@ -935,10 +949,10 @@
                 SQL
               </span>
               <div class="gd-node-tooltip" role="tooltip">
-                <span class="gd-node-tooltip-code">NODE_03 // SQL &amp; POSTGRESQL</span>
+                <span class="gd-node-tooltip-code">NODE_03 // SQL, POSTGRESQL &amp; REDIS</span>
                 <p class="gd-node-tooltip-desc">
-                  Modelagem relacional (DER), DDL/DML, integridade referencial, ENUMs,
-                  constraints CHECK e consultas analíticas.
+                  PostgreSQL 14/16 (DER, DDL/DML, ENUMs, CHECK), deduplicação SHA-256
+                  sem jobs duplicados e cache/rankings em Redis 7.
                 </p>
               </div>
             </div>
@@ -1010,10 +1024,10 @@
                 LINUX
               </span>
               <div class="gd-node-tooltip" role="tooltip">
-                <span class="gd-node-tooltip-code">NODE_07 // LINUX &amp; AMBIENTE DEV</span>
+                <span class="gd-node-tooltip-code">NODE_07 // LINUX, DOCKER &amp; K6</span>
                 <p class="gd-node-tooltip-desc">
-                  Terminal shell, permissões, processos, containerização com Docker e
-                  operação de ambientes de deploy em nuvem.
+                  Shell Linux, Docker Compose, testes de carga k6, GitHub Actions CI/CD,
+                  sanitização FFmpeg e deploy em nuvem.
                 </p>
               </div>
             </div>
@@ -1038,16 +1052,16 @@
         </div>
       </div>
 
-      <span class="gd-section-index" aria-hidden="true">04 / 05</span>
+      <span class="gd-section-index" aria-hidden="true">05 / 06</span>
     </section>
 
     <!-- ====================================================================
-         SECAO 05 — AQUISICAO, CONTATO & RODAPE DE TELEMETRIA
+         SECAO 06 — AQUISICAO, CONTATO & RODAPE DE TELEMETRIA
          ==================================================================== -->
     <footer id="contato" class="gd-section gd-footer-section" aria-labelledby="contato-title">
       <div class="gd-section-container">
         <div class="gd-cta-block gd-reveal">
-          <span class="gd-eyebrow">[ 05 // AQUISIÇÃO &amp; CONTATO ]</span>
+          <span class="gd-eyebrow">[ 06 // AQUISIÇÃO &amp; CONTATO ]</span>
           <h2 id="contato-title" class="gd-cta-title">
             PRONTO PARA ENTRAR EM<br>PRODUÇÃO NA SUA EQUIPE.
           </h2>
@@ -1099,7 +1113,7 @@
             <p class="mb-0 small">Técnico em ADS — Instituto J&amp;F</p>
           </div>
 
-          <!-- Coluna 2: Navegacao Rapida (Correcao 05: 02, 03, 04) -->
+          <!-- Coluna 2: Navegacao Rapida (02..05) -->
           <div class="gd-footer-col">
             <ul class="gd-footer-nav-list">
               <li>
@@ -1115,8 +1129,14 @@
                 </a>
               </li>
               <li>
-                <a class="gd-footer-nav-link" href="#arsenal">
+                <a class="gd-footer-nav-link" href="#resonantia">
                   <span class="gd-footer-nav-num">04</span>
+                  <span>Case Resonantia</span>
+                </a>
+              </li>
+              <li>
+                <a class="gd-footer-nav-link" href="#arsenal">
+                  <span class="gd-footer-nav-num">05</span>
                   <span>Arsenal 3D</span>
                 </a>
               </li>
@@ -1142,6 +1162,24 @@
                   target="_blank"
                   rel="noopener noreferrer">
                   Efficientia-servlet
+                </a>
+              </li>
+              <li>
+                <a
+                  class="gd-footer-ext-link"
+                  href="https://github.com/ODonegatti/resonantia"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Resonantia (GitHub)
+                </a>
+              </li>
+              <li>
+                <a
+                  class="gd-footer-ext-link"
+                  href="https://odonegatti.github.io/resonantia/"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Demo Resonantia 24/7
                 </a>
               </li>
               <li>
@@ -1171,7 +1209,7 @@
         </div>
       </div>
 
-      <span class="gd-section-index" aria-hidden="true">05 / 05</span>
+      <span class="gd-section-index" aria-hidden="true">06 / 06</span>
     </footer>
   </main>
 
@@ -1239,10 +1277,11 @@
               </li>
 
               <li class="gd-security-item">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9A441" stroke-width="1.6" aria-hidden="true">
-                  <rect x="4" y="11" width="16" height="10" rx="2"></rect>
-                  <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                  <circle cx="12" cy="16" r="1.2" fill="#D9A441"></circle>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9A441" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="8" cy="15" r="4"></circle>
+                  <path d="M10.85 12.15 19 4"></path>
+                  <path d="M18 5 20 7"></path>
+                  <path d="M15 8 17 10"></path>
                 </svg>
                 <span>
                   SHA-256 para anonimização indexada de CPF
