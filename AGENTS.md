@@ -30,7 +30,7 @@ Antes de propor planos ou escrever codigo, siga estritamente esta ordem:
 ODonegatti/
 ├── AGENTS.md                        # Ponto de entrada obrigatorio para agentes (este arquivo)
 ├── README.md                        # Documentacao publica do repositorio
-├── index.html                       # Estrutura HTML5 semantica + Bootstrap 5 + Modal Efficientia
+├── index.html                       # Estrutura HTML5 semantica + Bootstrap 5 + Modais (Efficientia, Resonantia, CV)
 ├── assets/
 │   ├── CV_Giovanni_Donegatti.pdf    # Curriculo para download direto (atributo download)
 │   └── portrait.jpg                 # Retrato futuro (ate existir, manter slot PORTRAIT_SLOT_01)
@@ -39,8 +39,8 @@ ODonegatti/
 │   ├── layout.css                   # Grid (Bento + Split), Flexbox, Display/Position e @media
 │   └── effects.css                  # Especificidade sobre Bootstrap, ::before/::after, :hover e cards dos 8 nos
 ├── js/
-│   ├── animations.js                # Scroll Reveal, Spotlight metalico, Typing e Contadores numericos
-│   └── black-widow-3d.js            # [FASE 2] Cena Three.js procedural + projecao 3D -> variaveis CSS
+│   ├── animations.js                # Scroll Reveal, Spotlight, Typing, Contadores PT-BR, Progresso Header, Barras k6 & Fallback
+│   └── black-widow-3d.js            # [FASE 2] Cena Three.js procedural + projecao 3D -> variaveis CSS (Secao 05 Arsenal)
 └── docs/
     └── design-refs/
         ├── 01-hero.png              # Referencia visual: Navbar + Hero + PORTRAIT_SLOT_01
